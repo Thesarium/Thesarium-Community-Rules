@@ -1,0 +1,10 @@
+{
+  "canonical_name": "rhein_neckar_verkehr",
+  "display_name": "Rhein-Neckar-Verkehr",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "rhein-neckar-verkehr" },
+    { "type": "name_fuzzy", "value": "rnv" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "boconcept",
+  "display_name": "BoConcept",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "boconcept" }
+  ]
+}

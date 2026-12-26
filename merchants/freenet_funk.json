@@ -1,0 +1,9 @@
+{
+  "canonical_name": "freenet_funk",
+  "display_name": "freenet FUNK",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "freenet funk" }
+  ]
+}

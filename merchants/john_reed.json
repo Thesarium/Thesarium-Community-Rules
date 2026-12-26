@@ -1,0 +1,9 @@
+{
+  "canonical_name": "john_reed",
+  "display_name": "John Reed",
+  "default_category_template_key": "freizeit_hobbies_soziales.sport_fitness",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "john reed" }
+  ]
+}

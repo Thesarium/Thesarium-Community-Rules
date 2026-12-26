@@ -1,0 +1,10 @@
+{
+  "canonical_name": "zoom_video",
+  "display_name": "Zoom Video",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "zoom video" },
+    { "type": "name_fuzzy", "value": "zoom.us" }
+  ]
+}

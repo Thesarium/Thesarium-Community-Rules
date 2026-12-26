@@ -1,0 +1,10 @@
+{
+  "canonical_name": "kalorimeta",
+  "display_name": "KALORIMETA",
+  "default_category_template_key": "wohnen.wohnnebenkosten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "kalorimeta" },
+    { "type": "name_fuzzy", "value": "kalo gmbh deutschland" }
+  ]
+}

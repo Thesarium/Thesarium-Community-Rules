@@ -1,0 +1,10 @@
+{
+  "canonical_name": "ditsch",
+  "display_name": "Ditsch",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "ditsch" },
+    { "type": "name_fuzzy", "value": "brezelbaeckerei ditsch" }
+  ]
+}

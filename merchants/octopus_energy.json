@@ -1,0 +1,9 @@
+{
+  "canonical_name": "octopus_energy",
+  "display_name": "Octopus Energy",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "octopus energy" }
+  ]
+}

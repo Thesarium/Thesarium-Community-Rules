@@ -1,0 +1,9 @@
+{
+  "canonical_name": "v_markt",
+  "display_name": "V-Markt",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "v-markt" }
+  ]
+}

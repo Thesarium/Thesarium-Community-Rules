@@ -1,0 +1,9 @@
+{
+  "canonical_name": "1_1_mobilfunk",
+  "display_name": "1&1 Mobilfunk",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "1&1 mobilfunk" }
+  ]
+}

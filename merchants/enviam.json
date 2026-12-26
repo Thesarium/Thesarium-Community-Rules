@@ -1,0 +1,10 @@
+{
+  "canonical_name": "enviam",
+  "display_name": "enviaM",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "enviam" },
+    { "type": "name_fuzzy", "value": "envia mitteldeutsche energie" }
+  ]
+}

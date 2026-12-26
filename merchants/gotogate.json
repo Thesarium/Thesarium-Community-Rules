@@ -1,0 +1,9 @@
+{
+  "canonical_name": "gotogate",
+  "display_name": "Gotogate",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "gotogate" }
+  ]
+}

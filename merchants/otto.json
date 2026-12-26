@@ -1,0 +1,10 @@
+{
+  "canonical_name": "otto",
+  "display_name": "OTTO",
+  "default_category_template_key": "shopping_unterhaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "otto" },
+    { "type": "name_fuzzy", "value": "otto payments" }
+  ]
+}

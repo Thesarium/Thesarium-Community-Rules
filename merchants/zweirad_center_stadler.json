@@ -1,0 +1,10 @@
+{
+  "canonical_name": "zweirad_center_stadler",
+  "display_name": "Zweirad-Center Stadler",
+  "default_category_template_key": "freizeit_hobbies_soziales.sport_fitness",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "zweirad-center stadler" },
+    { "type": "name_fuzzy", "value": "zweirad stadler" }
+  ]
+}

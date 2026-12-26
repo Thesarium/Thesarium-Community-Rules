@@ -1,0 +1,9 @@
+{
+  "canonical_name": "scandinavian_airlines",
+  "display_name": "Scandinavian Airlines",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "scandinavian airlines" }
+  ]
+}

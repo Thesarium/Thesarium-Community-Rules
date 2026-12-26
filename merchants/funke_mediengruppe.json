@@ -1,0 +1,10 @@
+{
+  "canonical_name": "funke_mediengruppe",
+  "display_name": "FUNKE Mediengruppe",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "funke mediengruppe" },
+    { "type": "name_fuzzy", "value": "funke medien" }
+  ]
+}

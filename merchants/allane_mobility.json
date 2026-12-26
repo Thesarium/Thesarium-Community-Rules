@@ -1,0 +1,10 @@
+{
+  "canonical_name": "allane_mobility",
+  "display_name": "Allane Mobility",
+  "default_category_template_key": "mobilitaet.kfz_kredit_leasing_kauf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "allane mobility" },
+    { "type": "name_fuzzy", "value": "sixt leasing" }
+  ]
+}

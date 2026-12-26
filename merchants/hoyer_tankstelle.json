@@ -1,0 +1,9 @@
+{
+  "canonical_name": "hoyer_tankstelle",
+  "display_name": "Hoyer Tankstelle",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hoyer tankstelle" }
+  ]
+}

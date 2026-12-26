@@ -1,0 +1,10 @@
+{
+  "canonical_name": "kvb",
+  "display_name": "KVB",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "kvb" },
+    { "type": "name_fuzzy", "value": "koelner verkehrs-betriebe" }
+  ]
+}

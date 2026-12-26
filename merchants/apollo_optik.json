@@ -1,0 +1,9 @@
+{
+  "canonical_name": "apollo_optik",
+  "display_name": "Apollo-Optik",
+  "default_category_template_key": "gesundheit_wellness.arztbesuch_krankenhaus",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "apollo-optik" }
+  ]
+}

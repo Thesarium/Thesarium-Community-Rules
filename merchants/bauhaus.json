@@ -1,0 +1,9 @@
+{
+  "canonical_name": "bauhaus",
+  "display_name": "BAUHAUS",
+  "default_category_template_key": "wohnen.heimwerken_garten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bauhaus" }
+  ]
+}

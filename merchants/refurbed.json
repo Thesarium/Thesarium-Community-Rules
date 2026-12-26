@@ -1,0 +1,9 @@
+{
+  "canonical_name": "refurbed",
+  "display_name": "refurbed",
+  "default_category_template_key": "shopping_unterhaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "refurbed" }
+  ]
+}

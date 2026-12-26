@@ -1,0 +1,10 @@
+{
+  "canonical_name": "sv_sparkassenversicherung",
+  "display_name": "SV SparkassenVersicherung",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "sv sparkassenversicherung" },
+    { "type": "name_fuzzy", "value": "sparkassenversicherung" }
+  ]
+}

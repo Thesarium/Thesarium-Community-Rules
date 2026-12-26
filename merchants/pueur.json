@@ -1,0 +1,11 @@
+{
+  "canonical_name": "pueur",
+  "display_name": "PŸUR",
+  "default_category_template_key": "lebenshaltung.festnetz_internet",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "pÿur" },
+    { "type": "name_fuzzy", "value": "pyur" },
+    { "type": "name_fuzzy", "value": "tele columbus" }
+  ]
+}

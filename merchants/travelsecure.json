@@ -1,0 +1,9 @@
+{
+  "canonical_name": "travelsecure",
+  "display_name": "TravelSecure",
+  "default_category_template_key": "versicherung.reiseversicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "travelsecure" }
+  ]
+}

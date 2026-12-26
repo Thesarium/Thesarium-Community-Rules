@@ -1,0 +1,9 @@
+{
+  "canonical_name": "bfs_health_finance",
+  "display_name": "BFS health finance",
+  "default_category_template_key": "gesundheit_wellness.arztbesuch_krankenhaus",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bfs health finance" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "musikhaus_thomann",
+  "display_name": "Musikhaus Thomann",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "musikhaus thomann" }
+  ]
+}

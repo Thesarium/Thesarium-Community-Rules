@@ -1,0 +1,13 @@
+{
+  "canonical_name": "privataerztliche_verrechnungsstelle",
+  "display_name": "Privatärztliche Verrechnungsstelle",
+  "default_category_template_key": "gesundheit_wellness.arztbesuch_krankenhaus",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "privatärztliche verrechnungsstelle" },
+    { "type": "name_fuzzy", "value": "pvs holding" },
+    { "type": "name_fuzzy", "value": "pvs rhein-ruhr" },
+    { "type": "name_fuzzy", "value": "pvs bayern" },
+    { "type": "name_fuzzy", "value": "pvs berlin" }
+  ]
+}

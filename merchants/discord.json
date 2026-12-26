@@ -1,0 +1,9 @@
+{
+  "canonical_name": "discord",
+  "display_name": "Discord",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "discord" }
+  ]
+}

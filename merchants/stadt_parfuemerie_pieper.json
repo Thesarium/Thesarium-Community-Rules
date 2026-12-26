@@ -1,0 +1,10 @@
+{
+  "canonical_name": "stadt_parfuemerie_pieper",
+  "display_name": "Stadt-Parfümerie Pieper",
+  "default_category_template_key": "lebenshaltung.drogerie",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "stadt-parfümerie pieper" },
+    { "type": "name_fuzzy", "value": "parfuemerie pieper" }
+  ]
+}

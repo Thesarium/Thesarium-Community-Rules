@@ -1,0 +1,9 @@
+{
+  "canonical_name": "bundesamt_fuer_wirtschaft_und_ausfuhrkontrolle",
+  "display_name": "Bundesamt für Wirtschaft und Ausfuhrkontrolle",
+  "default_category_template_key": "einnahmen.staatliche_leistung_foerderung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bundesamt für wirtschaft und ausfuhrkontrolle" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "ewe_go",
+  "display_name": "EWE Go",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ewe go" }
+  ]
+}

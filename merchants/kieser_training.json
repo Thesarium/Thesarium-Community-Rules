@@ -1,0 +1,9 @@
+{
+  "canonical_name": "kieser_training",
+  "display_name": "Kieser Training",
+  "default_category_template_key": "freizeit_hobbies_soziales.sport_fitness",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "kieser training" }
+  ]
+}

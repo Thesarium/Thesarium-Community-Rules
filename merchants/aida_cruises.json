@@ -1,0 +1,9 @@
+{
+  "canonical_name": "aida_cruises",
+  "display_name": "AIDA Cruises",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "aida cruises" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "dkv_deutsche_krankenversicherung",
+  "display_name": "DKV Deutsche Krankenversicherung",
+  "default_category_template_key": "versicherung.krankenversicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "dkv deutsche krankenversicherung" },
+    { "type": "name_fuzzy", "value": "dkv" }
+  ]
+}

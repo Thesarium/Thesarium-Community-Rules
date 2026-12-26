@@ -1,0 +1,9 @@
+{
+  "canonical_name": "lidl_connect",
+  "display_name": "Lidl Connect",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "lidl connect" }
+  ]
+}

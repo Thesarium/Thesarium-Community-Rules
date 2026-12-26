@@ -1,0 +1,9 @@
+{
+  "canonical_name": "focus_magazin",
+  "display_name": "FOCUS Magazin",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "focus magazin" }
+  ]
+}

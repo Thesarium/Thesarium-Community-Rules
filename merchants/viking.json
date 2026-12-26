@@ -1,0 +1,10 @@
+{
+  "canonical_name": "viking",
+  "display_name": "Viking",
+  "default_category_template_key": "shopping_unterhaltung.bueromaterial",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "viking" },
+    { "type": "name_fuzzy", "value": "viking direkt" }
+  ]
+}

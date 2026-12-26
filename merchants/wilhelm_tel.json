@@ -1,0 +1,9 @@
+{
+  "canonical_name": "wilhelm_tel",
+  "display_name": "wilhelm.tel",
+  "default_category_template_key": "lebenshaltung.festnetz_internet",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "wilhelm.tel" }
+  ]
+}

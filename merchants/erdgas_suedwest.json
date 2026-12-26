@@ -1,0 +1,9 @@
+{
+  "canonical_name": "erdgas_suedwest",
+  "display_name": "Erdgas Südwest",
+  "default_category_template_key": "wohnen.gas",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "erdgas südwest" }
+  ]
+}

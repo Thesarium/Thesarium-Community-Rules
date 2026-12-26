@@ -1,0 +1,11 @@
+{
+  "canonical_name": "aldi_talk",
+  "display_name": "ALDI TALK",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "aldi talk" },
+    { "type": "name_fuzzy", "value": "alditalk" },
+    { "type": "name_fuzzy", "value": "medion mobile" }
+  ]
+}

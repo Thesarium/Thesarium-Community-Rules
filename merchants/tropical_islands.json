@@ -1,0 +1,9 @@
+{
+  "canonical_name": "tropical_islands",
+  "display_name": "Tropical Islands",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "tropical islands" }
+  ]
+}

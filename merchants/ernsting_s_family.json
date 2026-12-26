@@ -1,0 +1,10 @@
+{
+  "canonical_name": "ernsting_s_family",
+  "display_name": "Ernsting's family",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ernsting's family" },
+    { "type": "name_fuzzy", "value": "ernstings family" }
+  ]
+}

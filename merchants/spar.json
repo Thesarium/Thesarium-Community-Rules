@@ -1,0 +1,12 @@
+{
+  "canonical_name": "spar",
+  "display_name": "SPAR",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "spar" },
+    { "type": "name_fuzzy", "value": "interspar" },
+    { "type": "name_fuzzy", "value": "eurospar" },
+    { "type": "name_fuzzy", "value": "spar express" }
+  ]
+}

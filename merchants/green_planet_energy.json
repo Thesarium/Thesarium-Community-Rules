@@ -1,0 +1,10 @@
+{
+  "canonical_name": "green_planet_energy",
+  "display_name": "Green Planet Energy",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "green planet energy" },
+    { "type": "name_fuzzy", "value": "greenpeace energy" }
+  ]
+}

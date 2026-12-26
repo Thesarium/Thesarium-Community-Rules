@@ -1,0 +1,10 @@
+{
+  "canonical_name": "hse24",
+  "display_name": "HSE24",
+  "default_category_template_key": "shopping_unterhaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hse24" },
+    { "type": "name_fuzzy", "value": "home shopping europe" }
+  ]
+}

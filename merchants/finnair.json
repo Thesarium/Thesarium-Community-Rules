@@ -1,0 +1,9 @@
+{
+  "canonical_name": "finnair",
+  "display_name": "Finnair",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "finnair" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "santander_consumer_leasing",
+  "display_name": "Santander Consumer Leasing",
+  "default_category_template_key": "mobilitaet.kfz_kredit_leasing_kauf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "santander consumer leasing" }
+  ]
+}

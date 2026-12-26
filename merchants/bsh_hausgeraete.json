@@ -1,0 +1,10 @@
+{
+  "canonical_name": "bsh_hausgeraete",
+  "display_name": "BSH Hausgeräte",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bsh hausgeräte" },
+    { "type": "name_fuzzy", "value": "bosch hausgeraete" }
+  ]
+}

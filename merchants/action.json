@@ -1,0 +1,11 @@
+{
+  "canonical_name": "action",
+  "display_name": "Action",
+  "default_category_template_key": "lebenshaltung.haushaltsbedarf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "action" },
+    { "type": "name_fuzzy", "value": "action filiale" },
+    { "type": "name_fuzzy", "value": "action deutschland" }
+  ]
+}

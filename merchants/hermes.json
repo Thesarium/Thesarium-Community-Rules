@@ -1,0 +1,12 @@
+{
+  "canonical_name": "hermes",
+  "display_name": "Hermes",
+  "default_category_template_key": "lebenshaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "hermes" },
+    { "type": "name_fuzzy", "value": "hermes germany" },
+    { "type": "name_fuzzy", "value": "hermes logistik" },
+    { "type": "name_fuzzy", "value": "myhermes" }
+  ]
+}

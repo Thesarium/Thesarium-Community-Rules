@@ -1,0 +1,9 @@
+{
+  "canonical_name": "pro_optik",
+  "display_name": "pro optik",
+  "default_category_template_key": "gesundheit_wellness.arztbesuch_krankenhaus",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "pro optik" }
+  ]
+}

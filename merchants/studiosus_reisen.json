@@ -1,0 +1,9 @@
+{
+  "canonical_name": "studiosus_reisen",
+  "display_name": "Studiosus Reisen",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "studiosus reisen" }
+  ]
+}

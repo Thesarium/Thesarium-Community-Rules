@@ -1,0 +1,9 @@
+{
+  "canonical_name": "e_vita",
+  "display_name": "E.VITA",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "e.vita" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "omv",
+  "display_name": "OMV",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "omv" }
+  ]
+}

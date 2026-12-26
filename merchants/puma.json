@@ -1,0 +1,11 @@
+{
+  "canonical_name": "puma",
+  "display_name": "PUMA",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "puma" },
+    { "type": "name_fuzzy", "value": "puma europe" },
+    { "type": "name_fuzzy", "value": "puma store" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "monoprix",
+  "display_name": "Monoprix",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "monoprix" }
+  ]
+}

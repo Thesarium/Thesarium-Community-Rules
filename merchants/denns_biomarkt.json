@@ -1,0 +1,11 @@
+{
+  "canonical_name": "denns_biomarkt",
+  "display_name": "denns BioMarkt",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "denns biomarkt" },
+    { "type": "name_fuzzy", "value": "denns" },
+    { "type": "name_fuzzy", "value": "denn s biomarkt" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "costa_kreuzfahrten",
+  "display_name": "Costa Kreuzfahrten",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "costa kreuzfahrten" },
+    { "type": "name_fuzzy", "value": "costa crociere" }
+  ]
+}

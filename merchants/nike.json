@@ -1,0 +1,11 @@
+{
+  "canonical_name": "nike",
+  "display_name": "Nike",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "nike" },
+    { "type": "name_fuzzy", "value": "nike.com" },
+    { "type": "name_fuzzy", "value": "nike retail" }
+  ]
+}

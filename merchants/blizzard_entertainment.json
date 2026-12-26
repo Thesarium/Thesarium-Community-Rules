@@ -1,0 +1,10 @@
+{
+  "canonical_name": "blizzard_entertainment",
+  "display_name": "Blizzard Entertainment",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "blizzard entertainment" },
+    { "type": "name_fuzzy", "value": "battle.net" }
+  ]
+}

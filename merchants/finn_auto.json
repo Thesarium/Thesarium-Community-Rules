@@ -1,0 +1,10 @@
+{
+  "canonical_name": "finn_auto",
+  "display_name": "FINN Auto",
+  "default_category_template_key": "mobilitaet.kfz_kredit_leasing_kauf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "finn auto" },
+    { "type": "name_fuzzy", "value": "finn mobility" }
+  ]
+}

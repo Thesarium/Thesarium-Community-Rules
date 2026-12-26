@@ -1,0 +1,10 @@
+{
+  "canonical_name": "ao_deutschland",
+  "display_name": "AO Deutschland",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "ao deutschland" },
+    { "type": "name_fuzzy", "value": "ao.com" }
+  ]
+}

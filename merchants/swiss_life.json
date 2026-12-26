@@ -1,0 +1,9 @@
+{
+  "canonical_name": "swiss_life",
+  "display_name": "Swiss Life",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "swiss life" }
+  ]
+}

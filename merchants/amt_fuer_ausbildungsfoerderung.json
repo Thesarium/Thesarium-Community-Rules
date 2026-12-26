@@ -1,0 +1,10 @@
+{
+  "canonical_name": "amt_fuer_ausbildungsfoerderung",
+  "display_name": "Amt für Ausbildungsförderung",
+  "default_category_template_key": "einnahmen.staatliche_leistung_foerderung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "amt für ausbildungsförderung" },
+    { "type": "name_fuzzy", "value": "bafoeg" }
+  ]
+}

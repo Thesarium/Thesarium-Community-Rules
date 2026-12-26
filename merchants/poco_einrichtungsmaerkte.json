@@ -1,0 +1,10 @@
+{
+  "canonical_name": "poco_einrichtungsmaerkte",
+  "display_name": "POCO Einrichtungsmärkte",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "poco einrichtungsmärkte" },
+    { "type": "name_fuzzy", "value": "poco einrichtungsmarkt" }
+  ]
+}

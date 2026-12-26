@@ -1,0 +1,9 @@
+{
+  "canonical_name": "vapiano",
+  "display_name": "Vapiano",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "vapiano" }
+  ]
+}

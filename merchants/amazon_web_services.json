@@ -1,0 +1,10 @@
+{
+  "canonical_name": "amazon_web_services",
+  "display_name": "Amazon Web Services",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "amazon web services" },
+    { "type": "name_fuzzy", "value": "aws emea" }
+  ]
+}

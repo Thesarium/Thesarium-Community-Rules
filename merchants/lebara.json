@@ -1,0 +1,9 @@
+{
+  "canonical_name": "lebara",
+  "display_name": "Lebara",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "lebara" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "deutsche_krebshilfe",
+  "display_name": "Deutsche Krebshilfe",
+  "default_category_template_key": "freizeit_hobbies_soziales.kirche_spende",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "deutsche krebshilfe" }
+  ]
+}

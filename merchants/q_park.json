@@ -1,0 +1,9 @@
+{
+  "canonical_name": "q_park",
+  "display_name": "Q-Park",
+  "default_category_template_key": "mobilitaet.kfz_sonstige",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "q-park" }
+  ]
+}

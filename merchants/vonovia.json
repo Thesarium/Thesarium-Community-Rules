@@ -1,0 +1,9 @@
+{
+  "canonical_name": "vonovia",
+  "display_name": "Vonovia",
+  "default_category_template_key": "wohnen.miete_wohngeld",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "vonovia" }
+  ]
+}

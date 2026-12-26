@@ -1,0 +1,9 @@
+{
+  "canonical_name": "flaschenpost",
+  "display_name": "flaschenpost",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "flaschenpost" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "starlink",
+  "display_name": "Starlink",
+  "default_category_template_key": "lebenshaltung.festnetz_internet",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "starlink" }
+  ]
+}

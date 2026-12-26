@@ -1,0 +1,9 @@
+{
+  "canonical_name": "british_airways",
+  "display_name": "British Airways",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "british airways" }
+  ]
+}

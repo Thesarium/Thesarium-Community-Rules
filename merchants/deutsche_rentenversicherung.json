@@ -1,0 +1,11 @@
+{
+  "canonical_name": "deutsche_rentenversicherung",
+  "display_name": "Deutsche Rentenversicherung",
+  "default_category_template_key": "einnahmen.rente_pension",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "deutsche rentenversicherung" },
+    { "type": "name_fuzzy", "value": "renten service" },
+    { "type": "name_fuzzy", "value": "rentenservice" }
+  ]
+}

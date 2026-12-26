@@ -1,0 +1,9 @@
+{
+  "canonical_name": "holidaycheck",
+  "display_name": "HolidayCheck",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "holidaycheck" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "skg_bank",
+  "display_name": "SKG Bank",
+  "default_category_template_key": "bank_kredit.kredittilgung_zinsen",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "skg bank" }
+  ]
+}

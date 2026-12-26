@@ -1,0 +1,9 @@
+{
+  "canonical_name": "music_store_professional",
+  "display_name": "MUSIC STORE professional",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "music store professional" }
+  ]
+}

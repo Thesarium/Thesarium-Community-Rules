@@ -1,0 +1,9 @@
+{
+  "canonical_name": "aerzte_ohne_grenzen",
+  "display_name": "Ärzte ohne Grenzen",
+  "default_category_template_key": "freizeit_hobbies_soziales.kirche_spende",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ärzte ohne grenzen" }
+  ]
+}

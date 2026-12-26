@@ -1,0 +1,10 @@
+{
+  "canonical_name": "vans",
+  "display_name": "Vans",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "vans" },
+    { "type": "name_fuzzy", "value": "vans europe" }
+  ]
+}

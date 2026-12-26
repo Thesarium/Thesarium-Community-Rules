@@ -1,0 +1,10 @@
+{
+  "canonical_name": "karlsruher_verkehrsverbund",
+  "display_name": "Karlsruher Verkehrsverbund",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "karlsruher verkehrsverbund" },
+    { "type": "name_fuzzy", "value": "kvv" }
+  ]
+}

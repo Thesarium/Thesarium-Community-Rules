@@ -1,0 +1,9 @@
+{
+  "canonical_name": "simon_mobile",
+  "display_name": "SIMon mobile",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "simon mobile" }
+  ]
+}

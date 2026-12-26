@@ -1,0 +1,9 @@
+{
+  "canonical_name": "momox",
+  "display_name": "momox",
+  "default_category_template_key": "shopping_unterhaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "momox" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "a_o_hostels",
+  "display_name": "a&o Hostels",
+  "default_category_template_key": "reisen.hotel_unterkunft",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "a&o hostels" },
+    { "type": "name_fuzzy", "value": "aohostels" }
+  ]
+}

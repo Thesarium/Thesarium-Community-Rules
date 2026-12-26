@@ -1,0 +1,10 @@
+{
+  "canonical_name": "freenow",
+  "display_name": "FREENOW",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "freenow" },
+    { "type": "name_fuzzy", "value": "free now" }
+  ]
+}

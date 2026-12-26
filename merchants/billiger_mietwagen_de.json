@@ -1,0 +1,9 @@
+{
+  "canonical_name": "billiger_mietwagen_de",
+  "display_name": "billiger-mietwagen.de",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "billiger-mietwagen.de" }
+  ]
+}

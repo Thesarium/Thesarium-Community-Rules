@@ -1,0 +1,9 @@
+{
+  "canonical_name": "calzedonia",
+  "display_name": "Calzedonia",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "calzedonia" }
+  ]
+}

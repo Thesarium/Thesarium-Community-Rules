@@ -1,0 +1,9 @@
+{
+  "canonical_name": "heag_mobilo",
+  "display_name": "HEAG mobilo",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "heag mobilo" }
+  ]
+}

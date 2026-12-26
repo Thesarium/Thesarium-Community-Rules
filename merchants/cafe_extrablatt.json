@@ -1,0 +1,10 @@
+{
+  "canonical_name": "cafe_extrablatt",
+  "display_name": "Cafe Extrablatt",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "cafe extrablatt" },
+    { "type": "name_fuzzy", "value": "extrablatt" }
+  ]
+}

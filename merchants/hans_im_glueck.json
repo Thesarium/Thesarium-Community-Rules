@@ -1,0 +1,9 @@
+{
+  "canonical_name": "hans_im_glueck",
+  "display_name": "Hans im Glück",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hans im glück" }
+  ]
+}

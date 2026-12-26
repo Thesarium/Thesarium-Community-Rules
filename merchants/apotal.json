@@ -1,0 +1,9 @@
+{
+  "canonical_name": "apotal",
+  "display_name": "apotal",
+  "default_category_template_key": "gesundheit_wellness.arznei_heilmittel",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "apotal" }
+  ]
+}

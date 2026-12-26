@@ -1,0 +1,9 @@
+{
+  "canonical_name": "eprimo",
+  "display_name": "eprimo",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "eprimo" }
+  ]
+}

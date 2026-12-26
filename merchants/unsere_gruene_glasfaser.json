@@ -1,0 +1,9 @@
+{
+  "canonical_name": "unsere_gruene_glasfaser",
+  "display_name": "Unsere Grüne Glasfaser",
+  "default_category_template_key": "lebenshaltung.festnetz_internet",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "unsere grüne glasfaser" }
+  ]
+}

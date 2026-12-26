@@ -1,0 +1,9 @@
+{
+  "canonical_name": "europa_park",
+  "display_name": "Europa-Park",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "europa-park" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "canonical_name": "axel_springer",
+  "display_name": "Axel Springer",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "axel springer" },
+    { "type": "name_fuzzy", "value": "bildplus" },
+    { "type": "name_fuzzy", "value": "bild plus" },
+    { "type": "name_fuzzy", "value": "weltplus" }
+  ]
+}

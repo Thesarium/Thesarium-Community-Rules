@@ -1,0 +1,9 @@
+{
+  "canonical_name": "hotels_com",
+  "display_name": "Hotels.com",
+  "default_category_template_key": "reisen.hotel_unterkunft",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hotels.com" }
+  ]
+}

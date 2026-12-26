@@ -1,0 +1,9 @@
+{
+  "canonical_name": "ticketmaster",
+  "display_name": "Ticketmaster",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ticketmaster" }
+  ]
+}

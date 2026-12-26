@@ -1,0 +1,9 @@
+{
+  "canonical_name": "schauinsland_reisen",
+  "display_name": "schauinsland-reisen",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "schauinsland-reisen" }
+  ]
+}

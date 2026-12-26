@@ -1,0 +1,9 @@
+{
+  "canonical_name": "tesla_supercharger",
+  "display_name": "Tesla Supercharger",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "tesla supercharger" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "toyota_kreditbank",
+  "display_name": "Toyota Kreditbank",
+  "default_category_template_key": "mobilitaet.kfz_kredit_leasing_kauf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "toyota kreditbank" },
+    { "type": "name_fuzzy", "value": "toyota leasing" }
+  ]
+}

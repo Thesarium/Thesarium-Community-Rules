@@ -1,0 +1,9 @@
+{
+  "canonical_name": "singapore_airlines",
+  "display_name": "Singapore Airlines",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "singapore airlines" }
+  ]
+}

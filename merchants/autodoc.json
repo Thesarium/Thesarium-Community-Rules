@@ -1,0 +1,9 @@
+{
+  "canonical_name": "autodoc",
+  "display_name": "AUTODOC",
+  "default_category_template_key": "mobilitaet.kfz_sonstige",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "autodoc" }
+  ]
+}

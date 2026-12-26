@@ -1,0 +1,9 @@
+{
+  "canonical_name": "tierpark_hagenbeck",
+  "display_name": "Tierpark Hagenbeck",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "tierpark hagenbeck" }
+  ]
+}

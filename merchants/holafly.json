@@ -1,0 +1,9 @@
+{
+  "canonical_name": "holafly",
+  "display_name": "Holafly",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "holafly" }
+  ]
+}

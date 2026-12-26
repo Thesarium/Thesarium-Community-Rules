@@ -1,0 +1,9 @@
+{
+  "canonical_name": "cewe",
+  "display_name": "CEWE",
+  "default_category_template_key": "shopping_unterhaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "cewe" }
+  ]
+}

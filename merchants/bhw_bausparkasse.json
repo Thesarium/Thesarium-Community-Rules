@@ -1,0 +1,9 @@
+{
+  "canonical_name": "bhw_bausparkasse",
+  "display_name": "BHW Bausparkasse",
+  "default_category_template_key": "sparen_anlegen.bausparen",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bhw bausparkasse" }
+  ]
+}

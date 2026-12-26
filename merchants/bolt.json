@@ -1,0 +1,11 @@
+{
+  "canonical_name": "bolt",
+  "display_name": "Bolt",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "bolt" },
+    { "type": "name_fuzzy", "value": "bolt.eu" },
+    { "type": "name_fuzzy", "value": "bolt operations" }
+  ]
+}

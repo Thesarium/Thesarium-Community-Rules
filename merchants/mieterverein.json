@@ -1,0 +1,11 @@
+{
+  "canonical_name": "mieterverein",
+  "display_name": "Mieterverein",
+  "default_category_template_key": "freizeit_hobbies_soziales",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "mieterverein" },
+    { "type": "name_fuzzy", "value": "mieterbund" },
+    { "type": "name_fuzzy", "value": "mieterschutzbund" }
+  ]
+}

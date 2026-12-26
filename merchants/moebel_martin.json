@@ -1,0 +1,9 @@
+{
+  "canonical_name": "moebel_martin",
+  "display_name": "Möbel Martin",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "möbel martin" }
+  ]
+}

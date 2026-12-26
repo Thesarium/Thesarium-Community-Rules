@@ -1,0 +1,9 @@
+{
+  "canonical_name": "creditplus_bank",
+  "display_name": "Creditplus Bank",
+  "default_category_template_key": "bank_kredit.kredittilgung_zinsen",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "creditplus bank" }
+  ]
+}

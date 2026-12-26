@@ -1,0 +1,9 @@
+{
+  "canonical_name": "lovoo",
+  "display_name": "LOVOO",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "lovoo" }
+  ]
+}

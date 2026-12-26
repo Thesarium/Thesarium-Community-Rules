@@ -1,0 +1,11 @@
+{
+  "canonical_name": "gothaer",
+  "display_name": "Gothaer",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "gothaer" },
+    { "type": "name_fuzzy", "value": "gothaer versicherung" },
+    { "type": "name_fuzzy", "value": "gothaer allgemeine" }
+  ]
+}

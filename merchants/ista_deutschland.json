@@ -1,0 +1,10 @@
+{
+  "canonical_name": "ista_deutschland",
+  "display_name": "ista Deutschland",
+  "default_category_template_key": "wohnen.wohnnebenkosten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ista deutschland" },
+    { "type": "name_fuzzy", "value": "ista se" }
+  ]
+}

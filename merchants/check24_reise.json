@@ -1,0 +1,9 @@
+{
+  "canonical_name": "check24_reise",
+  "display_name": "CHECK24 Reise",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "check24 reise" }
+  ]
+}

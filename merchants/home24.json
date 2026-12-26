@@ -1,0 +1,9 @@
+{
+  "canonical_name": "home24",
+  "display_name": "home24",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "home24" }
+  ]
+}

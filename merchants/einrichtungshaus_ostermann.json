@@ -1,0 +1,10 @@
+{
+  "canonical_name": "einrichtungshaus_ostermann",
+  "display_name": "Einrichtungshaus Ostermann",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "einrichtungshaus ostermann" },
+    { "type": "name_fuzzy", "value": "ostermann einrichtung" }
+  ]
+}

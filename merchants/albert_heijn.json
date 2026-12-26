@@ -1,0 +1,9 @@
+{
+  "canonical_name": "albert_heijn",
+  "display_name": "Albert Heijn",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "albert heijn" }
+  ]
+}

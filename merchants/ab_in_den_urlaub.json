@@ -1,0 +1,9 @@
+{
+  "canonical_name": "ab_in_den_urlaub",
+  "display_name": "ab-in-den-urlaub",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ab-in-den-urlaub" }
+  ]
+}

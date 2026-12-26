@@ -1,0 +1,9 @@
+{
+  "canonical_name": "bundesagentur_fuer_arbeit",
+  "display_name": "Bundesagentur für Arbeit",
+  "default_category_template_key": "einnahmen.staatliche_leistung_foerderung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bundesagentur für arbeit" }
+  ]
+}

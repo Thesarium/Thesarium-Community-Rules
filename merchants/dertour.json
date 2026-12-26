@@ -1,0 +1,10 @@
+{
+  "canonical_name": "dertour",
+  "display_name": "DERTOUR",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "dertour" },
+    { "type": "name_fuzzy", "value": "der touristik" }
+  ]
+}

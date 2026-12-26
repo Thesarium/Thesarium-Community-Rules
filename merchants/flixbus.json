@@ -1,0 +1,11 @@
+{
+  "canonical_name": "flixbus",
+  "display_name": "FlixBus",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "flixbus" },
+    { "type": "name_fuzzy", "value": "flixtrain" },
+    { "type": "name_fuzzy", "value": "flix se" }
+  ]
+}

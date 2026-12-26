@@ -1,0 +1,9 @@
+{
+  "canonical_name": "parfumdreams",
+  "display_name": "parfumdreams",
+  "default_category_template_key": "lebenshaltung.drogerie",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "parfumdreams" }
+  ]
+}

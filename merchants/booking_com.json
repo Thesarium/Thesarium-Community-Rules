@@ -1,0 +1,9 @@
+{
+  "canonical_name": "booking_com",
+  "display_name": "Booking.com",
+  "default_category_template_key": "reisen.hotel_unterkunft",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "booking.com" }
+  ]
+}

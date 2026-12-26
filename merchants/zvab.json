@@ -1,0 +1,10 @@
+{
+  "canonical_name": "zvab",
+  "display_name": "ZVAB",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "zvab" },
+    { "type": "name_fuzzy", "value": "abebooks" }
+  ]
+}

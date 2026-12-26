@@ -1,0 +1,9 @@
+{
+  "canonical_name": "cofidis",
+  "display_name": "Cofidis",
+  "default_category_template_key": "bank_kredit.kredittilgung_zinsen",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "cofidis" }
+  ]
+}

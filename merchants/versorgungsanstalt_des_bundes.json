@@ -1,0 +1,9 @@
+{
+  "canonical_name": "versorgungsanstalt_des_bundes",
+  "display_name": "Versorgungsanstalt des Bundes",
+  "default_category_template_key": "einnahmen.rente_pension",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "versorgungsanstalt des bundes" }
+  ]
+}

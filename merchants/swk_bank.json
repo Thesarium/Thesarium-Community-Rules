@@ -1,0 +1,9 @@
+{
+  "canonical_name": "swk_bank",
+  "display_name": "SWK Bank",
+  "default_category_template_key": "bank_kredit.kredittilgung_zinsen",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "swk bank" }
+  ]
+}

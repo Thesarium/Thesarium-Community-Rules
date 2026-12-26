@@ -1,0 +1,9 @@
+{
+  "canonical_name": "bike_discount",
+  "display_name": "bike-discount",
+  "default_category_template_key": "freizeit_hobbies_soziales.sport_fitness",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bike-discount" }
+  ]
+}

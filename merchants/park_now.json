@@ -1,0 +1,10 @@
+{
+  "canonical_name": "park_now",
+  "display_name": "PARK NOW",
+  "default_category_template_key": "mobilitaet.kfz_sonstige",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "park now" },
+    { "type": "name_fuzzy", "value": "parknow" }
+  ]
+}

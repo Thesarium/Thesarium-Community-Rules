@@ -1,0 +1,10 @@
+{
+  "canonical_name": "adolf_wuerth",
+  "display_name": "Adolf Würth",
+  "default_category_template_key": "wohnen.heimwerken_garten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "adolf würth" },
+    { "type": "name_fuzzy", "value": "wuerth industrie" }
+  ]
+}

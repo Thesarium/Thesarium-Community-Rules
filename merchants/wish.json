@@ -1,0 +1,10 @@
+{
+  "canonical_name": "wish",
+  "display_name": "Wish",
+  "default_category_template_key": "shopping_unterhaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "wish" },
+    { "type": "name_fuzzy", "value": "contextlogic" }
+  ]
+}

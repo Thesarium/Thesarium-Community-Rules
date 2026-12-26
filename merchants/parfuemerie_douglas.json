@@ -1,0 +1,9 @@
+{
+  "canonical_name": "parfuemerie_douglas",
+  "display_name": "Parfümerie Douglas",
+  "default_category_template_key": "lebenshaltung.drogerie",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "parfümerie douglas" }
+  ]
+}

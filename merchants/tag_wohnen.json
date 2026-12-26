@@ -1,0 +1,9 @@
+{
+  "canonical_name": "tag_wohnen",
+  "display_name": "TAG Wohnen",
+  "default_category_template_key": "wohnen.miete_wohngeld",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "tag wohnen" }
+  ]
+}

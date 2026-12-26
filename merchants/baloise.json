@@ -1,0 +1,11 @@
+{
+  "canonical_name": "baloise",
+  "display_name": "Baloise",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "baloise" },
+    { "type": "name_fuzzy", "value": "basler versicherung" },
+    { "type": "name_fuzzy", "value": "basler sachversicherung" }
+  ]
+}

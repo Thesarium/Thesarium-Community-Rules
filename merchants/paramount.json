@@ -1,0 +1,10 @@
+{
+  "canonical_name": "paramount",
+  "display_name": "Paramount+",
+  "default_category_template_key": "shopping_unterhaltung.tv_video_musik",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "paramount+" },
+    { "type": "name_fuzzy", "value": "paramount plus" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "neue_zuercher_zeitung",
+  "display_name": "Neue Zürcher Zeitung",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "neue zürcher zeitung" },
+    { "type": "name_fuzzy", "value": "nzz" }
+  ]
+}

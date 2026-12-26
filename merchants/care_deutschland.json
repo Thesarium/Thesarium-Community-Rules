@@ -1,0 +1,9 @@
+{
+  "canonical_name": "care_deutschland",
+  "display_name": "CARE Deutschland",
+  "default_category_template_key": "freizeit_hobbies_soziales.kirche_spende",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "care deutschland" }
+  ]
+}

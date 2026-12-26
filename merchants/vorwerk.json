@@ -1,0 +1,11 @@
+{
+  "canonical_name": "vorwerk",
+  "display_name": "Vorwerk",
+  "default_category_template_key": "lebenshaltung.haushaltsbedarf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "vorwerk" },
+    { "type": "name_fuzzy", "value": "vorwerk deutschland" },
+    { "type": "name_fuzzy", "value": "thermomix" }
+  ]
+}

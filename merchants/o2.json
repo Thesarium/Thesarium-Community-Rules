@@ -1,0 +1,10 @@
+{
+  "canonical_name": "o2",
+  "display_name": "O2",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "o2" },
+    { "type": "name_fuzzy", "value": "telefonica germany" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "toys_r_us",
+  "display_name": "Toys R Us",
+  "default_category_template_key": "kinder.spielwaren",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "toys r us" },
+    { "type": "name_fuzzy", "value": "toysrus" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "penny_mobil",
+  "display_name": "PENNY Mobil",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "penny mobil" }
+  ]
+}

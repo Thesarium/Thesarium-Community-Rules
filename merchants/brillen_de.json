@@ -1,0 +1,9 @@
+{
+  "canonical_name": "brillen_de",
+  "display_name": "brillen.de",
+  "default_category_template_key": "gesundheit_wellness.arztbesuch_krankenhaus",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "brillen.de" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "euromaster",
+  "display_name": "Euromaster",
+  "default_category_template_key": "mobilitaet.kfz_sonstige",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "euromaster" }
+  ]
+}

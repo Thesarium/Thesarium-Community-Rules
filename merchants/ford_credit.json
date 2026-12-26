@@ -1,0 +1,9 @@
+{
+  "canonical_name": "ford_credit",
+  "display_name": "Ford Credit",
+  "default_category_template_key": "mobilitaet.kfz_kredit_leasing_kauf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ford credit" }
+  ]
+}

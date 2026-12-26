@@ -1,0 +1,9 @@
+{
+  "canonical_name": "ig_metall",
+  "display_name": "IG Metall",
+  "default_category_template_key": "freizeit_hobbies_soziales",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ig metall" }
+  ]
+}

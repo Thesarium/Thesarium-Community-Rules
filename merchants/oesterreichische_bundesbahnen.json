@@ -1,0 +1,10 @@
+{
+  "canonical_name": "oesterreichische_bundesbahnen",
+  "display_name": "Österreichische Bundesbahnen",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "österreichische bundesbahnen" },
+    { "type": "name_fuzzy", "value": "oebb" }
+  ]
+}

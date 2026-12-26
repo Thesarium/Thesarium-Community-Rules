@@ -1,0 +1,9 @@
+{
+  "canonical_name": "proshop",
+  "display_name": "Proshop",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "proshop" }
+  ]
+}

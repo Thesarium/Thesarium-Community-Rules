@@ -1,0 +1,9 @@
+{
+  "canonical_name": "gruenwelt",
+  "display_name": "grünwelt",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "grünwelt" }
+  ]
+}

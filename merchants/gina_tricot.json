@@ -1,0 +1,9 @@
+{
+  "canonical_name": "gina_tricot",
+  "display_name": "Gina Tricot",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "gina tricot" }
+  ]
+}

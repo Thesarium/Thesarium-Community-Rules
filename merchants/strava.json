@@ -1,0 +1,9 @@
+{
+  "canonical_name": "strava",
+  "display_name": "Strava",
+  "default_category_template_key": "freizeit_hobbies_soziales.sport_fitness",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "strava" }
+  ]
+}

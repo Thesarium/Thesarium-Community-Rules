@@ -1,0 +1,10 @@
+{
+  "canonical_name": "playmobil",
+  "display_name": "PLAYMOBIL",
+  "default_category_template_key": "kinder.spielwaren",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "playmobil" },
+    { "type": "name_fuzzy", "value": "geobra brandstaetter" }
+  ]
+}

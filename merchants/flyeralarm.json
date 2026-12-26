@@ -1,0 +1,9 @@
+{
+  "canonical_name": "flyeralarm",
+  "display_name": "FLYERALARM",
+  "default_category_template_key": "shopping_unterhaltung.bueromaterial",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "flyeralarm" }
+  ]
+}

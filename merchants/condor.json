@@ -1,0 +1,10 @@
+{
+  "canonical_name": "condor",
+  "display_name": "Condor",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "condor" },
+    { "type": "name_fuzzy", "value": "condor flugdienst" }
+  ]
+}

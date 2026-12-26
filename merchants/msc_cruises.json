@@ -1,0 +1,10 @@
+{
+  "canonical_name": "msc_cruises",
+  "display_name": "MSC Cruises",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "msc cruises" },
+    { "type": "name_fuzzy", "value": "msc kreuzfahrten" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "bausparkasse_mainz",
+  "display_name": "Bausparkasse Mainz",
+  "default_category_template_key": "sparen_anlegen.bausparen",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bausparkasse mainz" }
+  ]
+}

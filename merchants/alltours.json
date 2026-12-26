@@ -1,0 +1,9 @@
+{
+  "canonical_name": "alltours",
+  "display_name": "alltours",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "alltours" }
+  ]
+}

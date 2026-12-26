@@ -1,0 +1,10 @@
+{
+  "canonical_name": "die_zeit",
+  "display_name": "DIE ZEIT",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "die zeit" },
+    { "type": "name_fuzzy", "value": "zeitverlag" }
+  ]
+}

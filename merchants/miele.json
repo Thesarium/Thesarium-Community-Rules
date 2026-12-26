@@ -1,0 +1,11 @@
+{
+  "canonical_name": "miele",
+  "display_name": "Miele",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "miele" },
+    { "type": "name_fuzzy", "value": "miele vertrieb" },
+    { "type": "name_fuzzy", "value": "miele & cie" }
+  ]
+}

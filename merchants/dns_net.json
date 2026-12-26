@@ -1,0 +1,9 @@
+{
+  "canonical_name": "dns_net",
+  "display_name": "DNS:NET",
+  "default_category_template_key": "lebenshaltung.festnetz_internet",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "dns:net" }
+  ]
+}

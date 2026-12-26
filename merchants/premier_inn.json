@@ -1,0 +1,9 @@
+{
+  "canonical_name": "premier_inn",
+  "display_name": "Premier Inn",
+  "default_category_template_key": "reisen.hotel_unterkunft",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "premier inn" }
+  ]
+}

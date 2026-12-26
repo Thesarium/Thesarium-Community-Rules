@@ -1,0 +1,9 @@
+{
+  "canonical_name": "otelo",
+  "display_name": "otelo",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "otelo" }
+  ]
+}

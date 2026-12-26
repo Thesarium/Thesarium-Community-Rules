@@ -1,0 +1,10 @@
+{
+  "canonical_name": "other_stories",
+  "display_name": "& Other Stories",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "& other stories" },
+    { "type": "name_fuzzy", "value": "other stories" }
+  ]
+}

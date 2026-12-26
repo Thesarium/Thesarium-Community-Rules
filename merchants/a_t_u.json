@@ -1,0 +1,11 @@
+{
+  "canonical_name": "a_t_u",
+  "display_name": "A.T.U",
+  "default_category_template_key": "mobilitaet.kfz_sonstige",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "a.t.u" },
+    { "type": "name_fuzzy", "value": "atu auto-teile-unger" },
+    { "type": "name_fuzzy", "value": "auto-teile-unger" }
+  ]
+}

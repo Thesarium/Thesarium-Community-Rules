@@ -1,0 +1,11 @@
+{
+  "canonical_name": "totalenergies",
+  "display_name": "TotalEnergies",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "totalenergies" },
+    { "type": "name_fuzzy", "value": "total deutschland" },
+    { "type": "name_fuzzy", "value": "total station" }
+  ]
+}

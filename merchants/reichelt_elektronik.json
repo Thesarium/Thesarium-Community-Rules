@@ -1,0 +1,9 @@
+{
+  "canonical_name": "reichelt_elektronik",
+  "display_name": "reichelt elektronik",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "reichelt elektronik" }
+  ]
+}

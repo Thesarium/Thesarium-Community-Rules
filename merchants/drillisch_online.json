@@ -1,0 +1,11 @@
+{
+  "canonical_name": "drillisch_online",
+  "display_name": "Drillisch Online",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "drillisch online" },
+    { "type": "name_fuzzy", "value": "simplytel" },
+    { "type": "name_fuzzy", "value": "winsim" }
+  ]
+}

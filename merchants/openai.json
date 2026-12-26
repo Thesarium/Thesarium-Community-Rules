@@ -1,0 +1,10 @@
+{
+  "canonical_name": "openai",
+  "display_name": "OpenAI",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "openai" },
+    { "type": "name_fuzzy", "value": "chatgpt" }
+  ]
+}

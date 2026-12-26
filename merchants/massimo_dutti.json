@@ -1,0 +1,9 @@
+{
+  "canonical_name": "massimo_dutti",
+  "display_name": "Massimo Dutti",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "massimo dutti" }
+  ]
+}

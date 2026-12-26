@@ -1,0 +1,10 @@
+{
+  "canonical_name": "transport_for_london",
+  "display_name": "Transport for London",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "transport for london" },
+    { "type": "name_fuzzy", "value": "tfl travel" }
+  ]
+}

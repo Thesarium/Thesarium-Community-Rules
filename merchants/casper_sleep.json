@@ -1,0 +1,9 @@
+{
+  "canonical_name": "casper_sleep",
+  "display_name": "Casper Sleep",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "casper sleep" }
+  ]
+}

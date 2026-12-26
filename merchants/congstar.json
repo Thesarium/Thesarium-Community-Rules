@@ -1,0 +1,9 @@
+{
+  "canonical_name": "congstar",
+  "display_name": "congstar",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "congstar" }
+  ]
+}

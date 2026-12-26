@@ -1,0 +1,10 @@
+{
+  "canonical_name": "domino_s",
+  "display_name": "Domino's",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "domino's" },
+    { "type": "name_fuzzy", "value": "dominos pizza" }
+  ]
+}

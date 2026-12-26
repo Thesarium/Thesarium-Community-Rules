@@ -1,0 +1,9 @@
+{
+  "canonical_name": "tap_air_portugal",
+  "display_name": "TAP Air Portugal",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "tap air portugal" }
+  ]
+}

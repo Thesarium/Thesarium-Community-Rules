@@ -32,13 +32,12 @@ hast, bleibt unverändert.
 Die App liest ausschließlich den Branch `stable`. Dorthin kommt nur, was geprüft und von einem
 Menschen freigegeben wurde. Änderungen auf `main` erreichen noch niemanden.
 
-## Warum hier nur wenige Händler stehen
+## Welche Händler hier stehen
 
-Klarwert bringt über 400 Händler schon mit
-([Liste](https://github.com/Klarwert/Klarwert/blob/main/src/db/seedMerchants.ts)). Hier steht, was
-seit der letzten Version dazugekommen oder besser geworden ist. Eine Kopie der ganzen Liste wäre
-schädlich: Ein Eintrag von hier ersetzt den mitgelieferten, eine alte Kopie würde also spätere
-Verbesserungen in der App wieder überschreiben.
+Alle, die Klarwert namentlich kennt, rund 1.270. Die App bringt dieselbe Liste schon mit
+([Quelle](https://github.com/Klarwert/Klarwert/blob/main/src/db/seedMerchants.ts)), hier kommt dazu,
+was zwischen zwei Versionen neu ist oder besser wird. Ob ein Händler fehlt, siehst du in der App unter
+**Kategorien → Händler** oder hier im Ordner [`merchants/`](merchants/).
 
 ## Lizenz
 

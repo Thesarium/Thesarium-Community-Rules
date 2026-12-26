@@ -1,0 +1,9 @@
+{
+  "canonical_name": "weltbild",
+  "display_name": "Weltbild",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "weltbild" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "roompot",
+  "display_name": "Roompot",
+  "default_category_template_key": "reisen.hotel_unterkunft",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "roompot" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "hertz",
+  "display_name": "Hertz",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "hertz" },
+    { "type": "name_fuzzy", "value": "hertz autovermietung" }
+  ]
+}

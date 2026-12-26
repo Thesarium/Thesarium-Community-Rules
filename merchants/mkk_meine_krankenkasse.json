@@ -1,0 +1,10 @@
+{
+  "canonical_name": "mkk_meine_krankenkasse",
+  "display_name": "mkk meine krankenkasse",
+  "default_category_template_key": "versicherung.krankenversicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "mkk meine krankenkasse" },
+    { "type": "name_fuzzy", "value": "meine krankenkasse" }
+  ]
+}

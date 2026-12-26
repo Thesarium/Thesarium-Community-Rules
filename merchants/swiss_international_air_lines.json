@@ -1,0 +1,11 @@
+{
+  "canonical_name": "swiss_international_air_lines",
+  "display_name": "SWISS International Air Lines",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "swiss international air lines" },
+    { "type": "name_fuzzy", "value": "swiss air lines" },
+    { "type": "name_fuzzy", "value": "swiss intl" }
+  ]
+}

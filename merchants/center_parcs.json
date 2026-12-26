@@ -1,0 +1,9 @@
+{
+  "canonical_name": "center_parcs",
+  "display_name": "Center Parcs",
+  "default_category_template_key": "reisen.hotel_unterkunft",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "center parcs" }
+  ]
+}

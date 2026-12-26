@@ -1,0 +1,9 @@
+{
+  "canonical_name": "wikinger_reisen",
+  "display_name": "Wikinger Reisen",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "wikinger reisen" }
+  ]
+}

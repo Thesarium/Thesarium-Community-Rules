@@ -25,8 +25,8 @@ describe("build", () => {
     const isSorted = (names) => expect(names).toEqual([...names].sort());
     isSorted(merchants.map((m) => m.canonical_name));
     isSorted(profiles.map((p) => p.name));
-    expect(head).toEqual({ schema_version: 1, source_version: expect.stringMatching(/^([0-9a-f]{12}|dev)$/) });
-    expect(bankHead).toEqual(head);
+    expect(head).toEqual({ schema_version: 1, source_version: expect.stringMatching(/^([0-9a-f]{12}|dev)$/), app_list: expect.any(Number) });
+    expect(bankHead).toEqual({ schema_version: 1, source_version: head.source_version });
   });
 
   it("schreibt das Suchfeld immer aus", () => {

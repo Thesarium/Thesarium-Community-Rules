@@ -1,0 +1,10 @@
+{
+  "canonical_name": "hagebau",
+  "display_name": "hagebau",
+  "default_category_template_key": "wohnen.heimwerken_garten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hagebau" },
+    { "type": "name_fuzzy", "value": "hagebaumarkt" }
+  ]
+}

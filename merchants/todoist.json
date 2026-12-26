@@ -1,0 +1,10 @@
+{
+  "canonical_name": "todoist",
+  "display_name": "Todoist",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "todoist" },
+    { "type": "name_fuzzy", "value": "doist" }
+  ]
+}

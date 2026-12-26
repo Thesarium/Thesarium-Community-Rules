@@ -1,0 +1,10 @@
+{
+  "canonical_name": "mcfit",
+  "display_name": "McFIT",
+  "default_category_template_key": "freizeit_hobbies_soziales.sport_fitness",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "mcfit" },
+    { "type": "name_fuzzy", "value": "rsg group" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "migros",
+  "display_name": "Migros",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "migros" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "canonical_name": "hoeffner",
+  "display_name": "Höffner",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "höffner" },
+    { "type": "name_fuzzy", "value": "hoeffner moebel" },
+    { "type": "name_fuzzy", "value": "moebel hoeffner" }
+  ]
+}

@@ -6,7 +6,7 @@
 // Commit statt des Datums. An `source_version` erkennt die App, dass es etwas Neues gibt.
 
 import { execFileSync } from "node:child_process";
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { isCli, ROOT, runFullValidation } from "./validate.mjs";
 
@@ -21,6 +21,9 @@ function currentCommit() {
   }
 }
 
+/** Welcher Stand der App-Liste hier steckt. Bringt eine App schon eine neuere mit, gilt für diese Händler ihre eigene. */
+const appListVersion = () => JSON.parse(readFileSync(path.join(ROOT, "app-list.json"), "utf8")).version;
+
 const sortBy = (key) => (a, b) => (a[key] < b[key] ? -1 : a[key] > b[key] ? 1 : 0);
 
 export function buildReleases(merchantFiles, bankProfileFiles) {
@@ -33,7 +36,7 @@ export function buildReleases(merchantFiles, bankProfileFiles) {
     aliases: data.aliases.map(({ type, field = "counterparty", value }) => ({ type, field, value })),
   }));
   return {
-    "haendler.json": { ...head, merchants: merchants.sort(sortBy("canonical_name")) },
+    "haendler.json": { ...head, app_list: appListVersion(), merchants: merchants.sort(sortBy("canonical_name")) },
     "bankprofile.json": { ...head, profiles: bankProfileFiles.map(({ data }) => data).sort(sortBy("name")) },
   };
 }

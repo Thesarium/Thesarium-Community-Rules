@@ -1,0 +1,9 @@
+{
+  "canonical_name": "deutsches_rotes_kreuz",
+  "display_name": "Deutsches Rotes Kreuz",
+  "default_category_template_key": "freizeit_hobbies_soziales.kirche_spende",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "deutsches rotes kreuz" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "kiko",
+  "display_name": "KIKO",
+  "default_category_template_key": "lebenshaltung.drogerie",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "kiko" },
+    { "type": "name_fuzzy", "value": "kiko milano" }
+  ]
+}

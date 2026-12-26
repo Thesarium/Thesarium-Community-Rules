@@ -1,0 +1,9 @@
+{
+  "canonical_name": "deutsche_glasfaser",
+  "display_name": "Deutsche Glasfaser",
+  "default_category_template_key": "lebenshaltung.festnetz_internet",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "deutsche glasfaser" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "yorck_kinogruppe",
+  "display_name": "Yorck Kinogruppe",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "yorck kinogruppe" }
+  ]
+}

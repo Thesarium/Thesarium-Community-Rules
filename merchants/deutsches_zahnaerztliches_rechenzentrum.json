@@ -1,0 +1,9 @@
+{
+  "canonical_name": "deutsches_zahnaerztliches_rechenzentrum",
+  "display_name": "Deutsches Zahnärztliches Rechenzentrum",
+  "default_category_template_key": "gesundheit_wellness.arztbesuch_krankenhaus",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "deutsches zahnärztliches rechenzentrum" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "grand_city_property",
+  "display_name": "Grand City Property",
+  "default_category_template_key": "wohnen.miete_wohngeld",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "grand city property" }
+  ]
+}

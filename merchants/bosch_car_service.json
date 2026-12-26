@@ -1,0 +1,9 @@
+{
+  "canonical_name": "bosch_car_service",
+  "display_name": "Bosch Car Service",
+  "default_category_template_key": "mobilitaet.kfz_sonstige",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bosch car service" }
+  ]
+}

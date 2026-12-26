@@ -1,0 +1,9 @@
+{
+  "canonical_name": "dpv_deutscher_pressevertrieb",
+  "display_name": "DPV Deutscher Pressevertrieb",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "dpv deutscher pressevertrieb" }
+  ]
+}

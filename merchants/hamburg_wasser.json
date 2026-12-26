@@ -1,0 +1,9 @@
+{
+  "canonical_name": "hamburg_wasser",
+  "display_name": "HAMBURG WASSER",
+  "default_category_template_key": "wohnen.wohnnebenkosten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hamburg wasser" }
+  ]
+}

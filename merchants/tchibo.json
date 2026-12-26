@@ -1,0 +1,9 @@
+{
+  "canonical_name": "tchibo",
+  "display_name": "Tchibo",
+  "default_category_template_key": "lebenshaltung.haushaltsbedarf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "tchibo" }
+  ]
+}

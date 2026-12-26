@@ -1,0 +1,10 @@
+{
+  "canonical_name": "beets_roots",
+  "display_name": "beets&roots",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "beets&roots" },
+    { "type": "name_fuzzy", "value": "beetsandroots" }
+  ]
+}

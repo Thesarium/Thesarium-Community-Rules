@@ -1,0 +1,9 @@
+{
+  "canonical_name": "b_b_hotels",
+  "display_name": "B&B Hotels",
+  "default_category_template_key": "reisen.hotel_unterkunft",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "b&b hotels" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "shop_apotheke",
+  "display_name": "Shop Apotheke",
+  "default_category_template_key": "gesundheit_wellness.arznei_heilmittel",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "shop apotheke" },
+    { "type": "name_fuzzy", "value": "redcare pharmacy" }
+  ]
+}

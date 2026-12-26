@@ -1,0 +1,9 @@
+{
+  "canonical_name": "brot_fuer_die_welt",
+  "display_name": "Brot für die Welt",
+  "default_category_template_key": "freizeit_hobbies_soziales.kirche_spende",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "brot für die welt" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "roller",
+  "display_name": "Roller",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "roller" },
+    { "type": "name_fuzzy", "value": "roller moebel" }
+  ]
+}

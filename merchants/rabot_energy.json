@@ -1,0 +1,10 @@
+{
+  "canonical_name": "rabot_energy",
+  "display_name": "Rabot Energy",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "rabot energy" },
+    { "type": "name_fuzzy", "value": "rabot charge" }
+  ]
+}

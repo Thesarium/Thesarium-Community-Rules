@@ -1,0 +1,9 @@
+{
+  "canonical_name": "raiffeisen_tankstelle",
+  "display_name": "Raiffeisen Tankstelle",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "raiffeisen tankstelle" }
+  ]
+}

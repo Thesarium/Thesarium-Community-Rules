@@ -1,0 +1,9 @@
+{
+  "canonical_name": "n_ergie",
+  "display_name": "N-ERGIE",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "n-ergie" }
+  ]
+}

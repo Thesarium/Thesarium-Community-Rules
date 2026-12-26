@@ -1,0 +1,9 @@
+{
+  "canonical_name": "m_net_telekommunikation",
+  "display_name": "M-net Telekommunikation",
+  "default_category_template_key": "lebenshaltung.festnetz_internet",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "m-net telekommunikation" }
+  ]
+}

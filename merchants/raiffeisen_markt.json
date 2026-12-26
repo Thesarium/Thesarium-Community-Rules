@@ -1,0 +1,10 @@
+{
+  "canonical_name": "raiffeisen_markt",
+  "display_name": "Raiffeisen-Markt",
+  "default_category_template_key": "wohnen.heimwerken_garten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "raiffeisen-markt" },
+    { "type": "name_fuzzy", "value": "raiffeisenmarkt" }
+  ]
+}

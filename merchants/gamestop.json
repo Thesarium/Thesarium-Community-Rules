@@ -1,0 +1,9 @@
+{
+  "canonical_name": "gamestop",
+  "display_name": "GameStop",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "gamestop" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "goldbeck_parking",
+  "display_name": "Goldbeck Parking",
+  "default_category_template_key": "mobilitaet.kfz_sonstige",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "goldbeck parking" }
+  ]
+}

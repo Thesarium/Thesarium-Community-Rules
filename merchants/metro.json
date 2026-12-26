@@ -1,0 +1,11 @@
+{
+  "canonical_name": "metro",
+  "display_name": "METRO",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "metro" },
+    { "type": "name_fuzzy", "value": "metro deutschland" },
+    { "type": "name_fuzzy", "value": "metro cash & carry" }
+  ]
+}

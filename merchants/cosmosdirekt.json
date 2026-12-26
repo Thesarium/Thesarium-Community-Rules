@@ -1,0 +1,9 @@
+{
+  "canonical_name": "cosmosdirekt",
+  "display_name": "CosmosDirekt",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "cosmosdirekt" }
+  ]
+}

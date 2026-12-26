@@ -1,0 +1,10 @@
+{
+  "canonical_name": "deutsche_post",
+  "display_name": "Deutsche Post",
+  "default_category_template_key": "lebenshaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "deutsche post" },
+    { "type": "name_fuzzy", "value": "postfiliale" }
+  ]
+}

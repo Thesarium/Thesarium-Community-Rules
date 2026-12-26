@@ -1,0 +1,9 @@
+{
+  "canonical_name": "vinos_de",
+  "display_name": "Vinos.de",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "vinos.de" }
+  ]
+}

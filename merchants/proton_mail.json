@@ -1,0 +1,11 @@
+{
+  "canonical_name": "proton_mail",
+  "display_name": "Proton Mail",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "proton mail" },
+    { "type": "name_fuzzy", "value": "proton technologies" },
+    { "type": "name_fuzzy", "value": "protonmail" }
+  ]
+}

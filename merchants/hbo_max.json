@@ -1,0 +1,10 @@
+{
+  "canonical_name": "hbo_max",
+  "display_name": "HBO Max",
+  "default_category_template_key": "shopping_unterhaltung.tv_video_musik",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hbo max" },
+    { "type": "name_fuzzy", "value": "hbomax" }
+  ]
+}

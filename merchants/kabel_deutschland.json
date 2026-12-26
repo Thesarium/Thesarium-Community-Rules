@@ -1,0 +1,11 @@
+{
+  "canonical_name": "kabel_deutschland",
+  "display_name": "Kabel Deutschland",
+  "default_category_template_key": "lebenshaltung.festnetz_internet",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "kabel deutschland" },
+    { "type": "name_fuzzy", "value": "vodafone kabel" },
+    { "type": "name_fuzzy", "value": "vodafone west" }
+  ]
+}

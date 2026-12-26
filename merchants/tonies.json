@@ -1,0 +1,10 @@
+{
+  "canonical_name": "tonies",
+  "display_name": "tonies",
+  "default_category_template_key": "kinder.spielwaren",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "tonies" },
+    { "type": "name_fuzzy", "value": "boxine" }
+  ]
+}

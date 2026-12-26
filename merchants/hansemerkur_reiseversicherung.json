@@ -1,0 +1,9 @@
+{
+  "canonical_name": "hansemerkur_reiseversicherung",
+  "display_name": "HanseMerkur Reiseversicherung",
+  "default_category_template_key": "versicherung.reiseversicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hansemerkur reiseversicherung" }
+  ]
+}

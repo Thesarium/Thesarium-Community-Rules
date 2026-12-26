@@ -1,0 +1,9 @@
+{
+  "canonical_name": "cinemaxx",
+  "display_name": "CinemaxX",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "cinemaxx" }
+  ]
+}

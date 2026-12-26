@@ -1,0 +1,9 @@
+{
+  "canonical_name": "grover_group",
+  "display_name": "Grover Group",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "grover group" }
+  ]
+}

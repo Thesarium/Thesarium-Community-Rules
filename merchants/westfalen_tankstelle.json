@@ -1,0 +1,9 @@
+{
+  "canonical_name": "westfalen_tankstelle",
+  "display_name": "Westfalen Tankstelle",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "westfalen tankstelle" }
+  ]
+}

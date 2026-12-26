@@ -1,0 +1,11 @@
+{
+  "canonical_name": "norma",
+  "display_name": "Norma",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "norma" },
+    { "type": "name_fuzzy", "value": "norma lebensmittelfilialbetrieb" },
+    { "type": "name_fuzzy", "value": "norma sagt danke" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "tibber",
+  "display_name": "Tibber",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "tibber" }
+  ]
+}

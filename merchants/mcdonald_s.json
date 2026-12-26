@@ -1,0 +1,10 @@
+{
+  "canonical_name": "mcdonald_s",
+  "display_name": "McDonald's",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "mcdonald's" },
+    { "type": "name_fuzzy", "value": "mcdonalds" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "hugo_boss",
+  "display_name": "HUGO BOSS",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hugo boss" }
+  ]
+}

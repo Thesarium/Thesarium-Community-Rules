@@ -1,0 +1,10 @@
+{
+  "canonical_name": "k_k",
+  "display_name": "K+K",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "k+k" },
+    { "type": "name_fuzzy", "value": "klaas & kock" }
+  ]
+}

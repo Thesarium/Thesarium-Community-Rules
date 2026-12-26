@@ -1,0 +1,9 @@
+{
+  "canonical_name": "taskrabbit",
+  "display_name": "TaskRabbit",
+  "default_category_template_key": "wohnen.haushaltsdienstleistungen",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "taskrabbit" }
+  ]
+}

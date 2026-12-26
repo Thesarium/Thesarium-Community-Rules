@@ -1,0 +1,9 @@
+{
+  "canonical_name": "fastned",
+  "display_name": "Fastned",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "fastned" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "canonical_name": "jet",
+  "display_name": "JET",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "jet" },
+    { "type": "name_fuzzy", "value": "jet-tankstelle" },
+    { "type": "name_fuzzy", "value": "jet tankstellen" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "canonical_name": "bp",
+  "display_name": "BP",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "bp" },
+    { "type": "name_fuzzy", "value": "bp station" },
+    { "type": "name_fuzzy", "value": "bp europa" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "canonical_name": "saga_siedlungs_ag",
+  "display_name": "SAGA Siedlungs-AG",
+  "default_category_template_key": "wohnen.miete_wohngeld",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "saga siedlungs-ag" },
+    { "type": "name_fuzzy", "value": "saga siedlungs" },
+    { "type": "name_fuzzy", "value": "saga unternehmensgruppe" }
+  ]
+}

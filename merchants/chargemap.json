@@ -1,0 +1,9 @@
+{
+  "canonical_name": "chargemap",
+  "display_name": "Chargemap",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "chargemap" }
+  ]
+}

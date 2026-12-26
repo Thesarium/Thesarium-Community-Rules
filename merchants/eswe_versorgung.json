@@ -1,0 +1,9 @@
+{
+  "canonical_name": "eswe_versorgung",
+  "display_name": "ESWE Versorgung",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "eswe versorgung" }
+  ]
+}

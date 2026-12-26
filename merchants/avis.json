@@ -1,0 +1,11 @@
+{
+  "canonical_name": "avis",
+  "display_name": "Avis",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "avis" },
+    { "type": "name_fuzzy", "value": "avis autovermietung" },
+    { "type": "name_fuzzy", "value": "avis budget" }
+  ]
+}

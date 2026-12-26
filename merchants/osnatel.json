@@ -1,0 +1,9 @@
+{
+  "canonical_name": "osnatel",
+  "display_name": "osnatel",
+  "default_category_template_key": "lebenshaltung.festnetz_internet",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "osnatel" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "automattic",
+  "display_name": "Automattic",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "automattic" },
+    { "type": "name_fuzzy", "value": "wordpress" }
+  ]
+}

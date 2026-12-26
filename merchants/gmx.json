@@ -1,0 +1,10 @@
+{
+  "canonical_name": "gmx",
+  "display_name": "GMX",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "gmx" },
+    { "type": "name_fuzzy", "value": "1&1 mail & media" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "mvg",
+  "display_name": "MVG",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "mvg" },
+    { "type": "name_fuzzy", "value": "muenchner verkehrsgesellschaft" }
+  ]
+}

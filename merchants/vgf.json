@@ -1,0 +1,9 @@
+{
+  "canonical_name": "vgf",
+  "display_name": "VGF",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "vgf" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "gag_immobilien",
+  "display_name": "GAG Immobilien",
+  "default_category_template_key": "wohnen.miete_wohngeld",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "gag immobilien" }
+  ]
+}

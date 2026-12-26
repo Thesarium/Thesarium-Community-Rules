@@ -1,0 +1,12 @@
+{
+  "canonical_name": "prime_video",
+  "display_name": "Prime Video",
+  "default_category_template_key": "shopping_unterhaltung.tv_video_musik",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "prime video" },
+    { "type": "name_fuzzy", "value": "amazon prime" },
+    { "type": "name_fuzzy", "value": "amzn prime" },
+    { "type": "name_fuzzy", "value": "amznprime" }
+  ]
+}

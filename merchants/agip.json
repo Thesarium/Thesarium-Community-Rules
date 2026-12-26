@@ -1,0 +1,11 @@
+{
+  "canonical_name": "agip",
+  "display_name": "Agip",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "agip" },
+    { "type": "name_fuzzy", "value": "eni deutschland" },
+    { "type": "name_fuzzy", "value": "eni station" }
+  ]
+}

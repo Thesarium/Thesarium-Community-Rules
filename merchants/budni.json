@@ -1,0 +1,10 @@
+{
+  "canonical_name": "budni",
+  "display_name": "Budni",
+  "default_category_template_key": "lebenshaltung.drogerie",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "budni" },
+    { "type": "name_fuzzy", "value": "budnikowsky" }
+  ]
+}

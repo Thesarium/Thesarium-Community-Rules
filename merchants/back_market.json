@@ -1,0 +1,10 @@
+{
+  "canonical_name": "back_market",
+  "display_name": "Back Market",
+  "default_category_template_key": "shopping_unterhaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "back market" },
+    { "type": "name_fuzzy", "value": "backmarket" }
+  ]
+}

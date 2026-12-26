@@ -1,0 +1,10 @@
+{
+  "canonical_name": "zurich",
+  "display_name": "Zurich",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "zurich" },
+    { "type": "name_fuzzy", "value": "zurich insurance" }
+  ]
+}

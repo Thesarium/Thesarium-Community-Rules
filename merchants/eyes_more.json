@@ -1,0 +1,10 @@
+{
+  "canonical_name": "eyes_more",
+  "display_name": "eyes + more",
+  "default_category_template_key": "gesundheit_wellness.arztbesuch_krankenhaus",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "eyes + more" },
+    { "type": "name_fuzzy", "value": "eyes and more" }
+  ]
+}

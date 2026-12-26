@@ -1,0 +1,9 @@
+{
+  "canonical_name": "hyundai_capital",
+  "display_name": "Hyundai Capital",
+  "default_category_template_key": "mobilitaet.kfz_kredit_leasing_kauf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hyundai capital" }
+  ]
+}

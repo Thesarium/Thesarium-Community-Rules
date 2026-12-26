@@ -1,0 +1,9 @@
+{
+  "canonical_name": "fraenk",
+  "display_name": "fraenk",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "fraenk" }
+  ]
+}

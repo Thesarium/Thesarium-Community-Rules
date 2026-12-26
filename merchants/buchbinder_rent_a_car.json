@@ -1,0 +1,9 @@
+{
+  "canonical_name": "buchbinder_rent_a_car",
+  "display_name": "Buchbinder Rent-a-Car",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "buchbinder rent-a-car" }
+  ]
+}

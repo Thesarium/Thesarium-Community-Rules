@@ -1,0 +1,11 @@
+{
+  "canonical_name": "c_a",
+  "display_name": "C&A",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "c&a" },
+    { "type": "name_fuzzy", "value": "c&a mode" },
+    { "type": "name_fuzzy", "value": "c&a filiale" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "baby_walz",
+  "display_name": "Baby-Walz",
+  "default_category_template_key": "kinder.spielwaren",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "baby-walz" }
+  ]
+}

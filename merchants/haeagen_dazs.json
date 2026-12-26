@@ -1,0 +1,10 @@
+{
+  "canonical_name": "haeagen_dazs",
+  "display_name": "Häagen-Dazs",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "häagen-dazs" },
+    { "type": "name_fuzzy", "value": "haagen-dazs" }
+  ]
+}

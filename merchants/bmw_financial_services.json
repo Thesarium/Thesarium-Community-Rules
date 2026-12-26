@@ -1,0 +1,10 @@
+{
+  "canonical_name": "bmw_financial_services",
+  "display_name": "BMW Financial Services",
+  "default_category_template_key": "mobilitaet.kfz_kredit_leasing_kauf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bmw financial services" },
+    { "type": "name_fuzzy", "value": "bmw leasing" }
+  ]
+}

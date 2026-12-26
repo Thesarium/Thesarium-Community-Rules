@@ -1,0 +1,13 @@
+{
+  "canonical_name": "h_m",
+  "display_name": "H&M",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "h&m" },
+    { "type": "name_fuzzy", "value": "h&m hennes" },
+    { "type": "name_fuzzy", "value": "hennes mauritz" },
+    { "type": "name_fuzzy", "value": "h&m online" },
+    { "type": "name_fuzzy", "value": "h&m sagt" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "big_direkt_gesund",
+  "display_name": "BIG direkt gesund",
+  "default_category_template_key": "versicherung.krankenversicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "big direkt gesund" }
+  ]
+}

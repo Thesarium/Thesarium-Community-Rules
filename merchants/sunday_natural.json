@@ -1,0 +1,9 @@
+{
+  "canonical_name": "sunday_natural",
+  "display_name": "Sunday Natural",
+  "default_category_template_key": "gesundheit_wellness.arznei_heilmittel",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "sunday natural" }
+  ]
+}

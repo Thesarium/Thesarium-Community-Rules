@@ -1,0 +1,10 @@
+{
+  "canonical_name": "designer_outlet",
+  "display_name": "Designer Outlet",
+  "default_category_template_key": "shopping_unterhaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "designer outlet" },
+    { "type": "name_fuzzy", "value": "mcarthurglen" }
+  ]
+}

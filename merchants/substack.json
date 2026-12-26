@@ -1,0 +1,9 @@
+{
+  "canonical_name": "substack",
+  "display_name": "Substack",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "substack" }
+  ]
+}

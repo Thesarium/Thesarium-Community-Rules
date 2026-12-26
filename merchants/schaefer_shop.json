@@ -1,0 +1,9 @@
+{
+  "canonical_name": "schaefer_shop",
+  "display_name": "Schäfer Shop",
+  "default_category_template_key": "shopping_unterhaltung.bueromaterial",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "schäfer shop" }
+  ]
+}

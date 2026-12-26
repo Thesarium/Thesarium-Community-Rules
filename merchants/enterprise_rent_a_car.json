@@ -1,0 +1,10 @@
+{
+  "canonical_name": "enterprise_rent_a_car",
+  "display_name": "Enterprise Rent-A-Car",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "enterprise rent-a-car" },
+    { "type": "name_fuzzy", "value": "enterprise autovermietung" }
+  ]
+}

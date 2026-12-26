@@ -1,0 +1,9 @@
+{
+  "canonical_name": "woolworth",
+  "display_name": "Woolworth",
+  "default_category_template_key": "lebenshaltung.haushaltsbedarf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "woolworth" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "hema",
+  "display_name": "HEMA",
+  "default_category_template_key": "lebenshaltung.haushaltsbedarf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "hema" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "deutsche_familienversicherung",
+  "display_name": "Deutsche Familienversicherung",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "deutsche familienversicherung" }
+  ]
+}

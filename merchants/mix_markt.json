@@ -1,0 +1,9 @@
+{
+  "canonical_name": "mix_markt",
+  "display_name": "Mix Markt",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "mix markt" }
+  ]
+}

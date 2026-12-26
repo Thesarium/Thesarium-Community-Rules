@@ -1,0 +1,9 @@
+{
+  "canonical_name": "planity",
+  "display_name": "Planity",
+  "default_category_template_key": "gesundheit_wellness.wellness_beauty",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "planity" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "rheinenergie",
+  "display_name": "RheinEnergie",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "rheinenergie" }
+  ]
+}

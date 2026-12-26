@@ -1,0 +1,11 @@
+{
+  "canonical_name": "mango",
+  "display_name": "MANGO",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "mango" },
+    { "type": "name_fuzzy", "value": "mango online" },
+    { "type": "name_fuzzy", "value": "punto fa" }
+  ]
+}

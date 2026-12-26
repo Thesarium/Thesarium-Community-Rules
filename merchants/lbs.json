@@ -1,0 +1,10 @@
+{
+  "canonical_name": "lbs",
+  "display_name": "LBS",
+  "default_category_template_key": "sparen_anlegen.bausparen",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "lbs" },
+    { "type": "name_fuzzy", "value": "landesbausparkasse" }
+  ]
+}

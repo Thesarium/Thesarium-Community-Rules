@@ -1,0 +1,10 @@
+{
+  "canonical_name": "the_body_shop",
+  "display_name": "The Body Shop",
+  "default_category_template_key": "lebenshaltung.drogerie",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "the body shop" },
+    { "type": "name_fuzzy", "value": "body shop" }
+  ]
+}

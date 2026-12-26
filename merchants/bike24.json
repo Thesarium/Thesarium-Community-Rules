@@ -1,0 +1,9 @@
+{
+  "canonical_name": "bike24",
+  "display_name": "Bike24",
+  "default_category_template_key": "freizeit_hobbies_soziales.sport_fitness",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bike24" }
+  ]
+}

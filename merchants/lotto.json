@@ -1,0 +1,15 @@
+{
+  "canonical_name": "lotto",
+  "display_name": "Lotto",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "lotto" },
+    { "type": "name_fuzzy", "value": "westlotto" },
+    { "type": "name_fuzzy", "value": "lotto bayern" },
+    { "type": "name_fuzzy", "value": "lotto hessen" },
+    { "type": "name_fuzzy", "value": "lotto baden-wuerttemberg" },
+    { "type": "name_fuzzy", "value": "lotto niedersachsen" },
+    { "type": "name_fuzzy", "value": "toto-lotto" }
+  ]
+}

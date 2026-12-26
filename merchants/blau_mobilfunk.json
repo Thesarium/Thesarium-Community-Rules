@@ -1,0 +1,9 @@
+{
+  "canonical_name": "blau_mobilfunk",
+  "display_name": "Blau Mobilfunk",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "blau mobilfunk" }
+  ]
+}

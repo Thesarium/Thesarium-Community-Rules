@@ -1,0 +1,10 @@
+{
+  "canonical_name": "apple",
+  "display_name": "Apple",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "apple" },
+    { "type": "name_fuzzy", "value": "itunes" }
+  ]
+}

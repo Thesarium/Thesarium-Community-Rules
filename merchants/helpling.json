@@ -1,0 +1,9 @@
+{
+  "canonical_name": "helpling",
+  "display_name": "Helpling",
+  "default_category_template_key": "wohnen.haushaltsdienstleistungen",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "helpling" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "canonical_name": "ayvens",
+  "display_name": "Ayvens",
+  "default_category_template_key": "mobilitaet.kfz_kredit_leasing_kauf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ayvens" },
+    { "type": "name_fuzzy", "value": "leaseplan" },
+    { "type": "name_fuzzy", "value": "ald automotive" }
+  ]
+}

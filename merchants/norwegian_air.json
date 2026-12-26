@@ -1,0 +1,9 @@
+{
+  "canonical_name": "norwegian_air",
+  "display_name": "Norwegian Air",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "norwegian air" }
+  ]
+}

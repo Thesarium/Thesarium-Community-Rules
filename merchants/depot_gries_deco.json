@@ -1,0 +1,10 @@
+{
+  "canonical_name": "depot_gries_deco",
+  "display_name": "DEPOT Gries Deco",
+  "default_category_template_key": "lebenshaltung.haushaltsbedarf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "depot gries deco" },
+    { "type": "name_fuzzy", "value": "gries deco" }
+  ]
+}

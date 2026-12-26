@@ -1,0 +1,11 @@
+{
+  "canonical_name": "e_on",
+  "display_name": "E.ON",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "e.on" },
+    { "type": "name_fuzzy", "value": "e.on energie" },
+    { "type": "name_fuzzy", "value": "eon energie" }
+  ]
+}

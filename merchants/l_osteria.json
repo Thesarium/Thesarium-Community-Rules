@@ -1,0 +1,10 @@
+{
+  "canonical_name": "l_osteria",
+  "display_name": "L'Osteria",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "l'osteria" },
+    { "type": "name_fuzzy", "value": "losteria" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "versicherungskammer_bayern",
+  "display_name": "Versicherungskammer Bayern",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "versicherungskammer bayern" }
+  ]
+}

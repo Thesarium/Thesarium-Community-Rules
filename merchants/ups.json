@@ -1,0 +1,10 @@
+{
+  "canonical_name": "ups",
+  "display_name": "UPS",
+  "default_category_template_key": "lebenshaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "ups" },
+    { "type": "name_fuzzy", "value": "united parcel service" }
+  ]
+}

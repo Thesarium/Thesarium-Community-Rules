@@ -1,0 +1,10 @@
+{
+  "canonical_name": "lemonade",
+  "display_name": "Lemonade",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "lemonade" },
+    { "type": "name_fuzzy", "value": "lemonade insurance" }
+  ]
+}

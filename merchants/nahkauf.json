@@ -1,0 +1,9 @@
+{
+  "canonical_name": "nahkauf",
+  "display_name": "nahkauf",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "nahkauf" }
+  ]
+}

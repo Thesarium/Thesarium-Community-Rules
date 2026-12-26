@@ -1,0 +1,10 @@
+{
+  "canonical_name": "new_york_times",
+  "display_name": "New York Times",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "new york times" },
+    { "type": "name_fuzzy", "value": "nytimes" }
+  ]
+}

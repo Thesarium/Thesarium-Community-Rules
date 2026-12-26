@@ -1,0 +1,9 @@
+{
+  "canonical_name": "lehmanns_media",
+  "display_name": "Lehmanns Media",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "lehmanns media" }
+  ]
+}

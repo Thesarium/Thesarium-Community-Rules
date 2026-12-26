@@ -1,0 +1,10 @@
+{
+  "canonical_name": "accor",
+  "display_name": "Accor",
+  "default_category_template_key": "reisen.hotel_unterkunft",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "accor" },
+    { "type": "name_fuzzy", "value": "accorhotels" }
+  ]
+}

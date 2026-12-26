@@ -1,0 +1,9 @@
+{
+  "canonical_name": "enbw_mobility",
+  "display_name": "EnBW mobility+",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "enbw mobility+" }
+  ]
+}

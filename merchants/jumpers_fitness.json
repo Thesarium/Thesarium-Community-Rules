@@ -1,0 +1,9 @@
+{
+  "canonical_name": "jumpers_fitness",
+  "display_name": "Jumpers Fitness",
+  "default_category_template_key": "freizeit_hobbies_soziales.sport_fitness",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "jumpers fitness" }
+  ]
+}

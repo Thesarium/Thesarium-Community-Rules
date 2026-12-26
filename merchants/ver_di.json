@@ -1,0 +1,10 @@
+{
+  "canonical_name": "ver_di",
+  "display_name": "ver.di",
+  "default_category_template_key": "freizeit_hobbies_soziales",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ver.di" },
+    { "type": "name_fuzzy", "value": "vereinte dienstleistungsgewerkschaft" }
+  ]
+}

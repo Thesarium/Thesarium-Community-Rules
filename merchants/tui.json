@@ -1,0 +1,9 @@
+{
+  "canonical_name": "tui",
+  "display_name": "TUI",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "tui" }
+  ]
+}

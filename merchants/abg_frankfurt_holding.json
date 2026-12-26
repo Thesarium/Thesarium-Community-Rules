@@ -1,0 +1,9 @@
+{
+  "canonical_name": "abg_frankfurt_holding",
+  "display_name": "ABG FRANKFURT HOLDING",
+  "default_category_template_key": "wohnen.miete_wohngeld",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "abg frankfurt holding" }
+  ]
+}

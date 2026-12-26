@@ -1,0 +1,9 @@
+{
+  "canonical_name": "tidal",
+  "display_name": "TIDAL",
+  "default_category_template_key": "shopping_unterhaltung.tv_video_musik",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "tidal" }
+  ]
+}

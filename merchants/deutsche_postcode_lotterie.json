@@ -1,0 +1,10 @@
+{
+  "canonical_name": "deutsche_postcode_lotterie",
+  "display_name": "Deutsche Postcode Lotterie",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "deutsche postcode lotterie" },
+    { "type": "name_fuzzy", "value": "postcode lotterie" }
+  ]
+}

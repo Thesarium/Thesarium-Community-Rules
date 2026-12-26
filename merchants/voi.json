@@ -1,0 +1,10 @@
+{
+  "canonical_name": "voi",
+  "display_name": "VOI",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "voi" },
+    { "type": "name_fuzzy", "value": "voi technology" }
+  ]
+}

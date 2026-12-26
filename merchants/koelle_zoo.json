@@ -1,0 +1,9 @@
+{
+  "canonical_name": "koelle_zoo",
+  "display_name": "Kölle Zoo",
+  "default_category_template_key": "lebenshaltung.haustier_bedarf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "kölle zoo" }
+  ]
+}

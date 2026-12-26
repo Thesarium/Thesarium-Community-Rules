@@ -1,0 +1,9 @@
+{
+  "canonical_name": "friday_versicherung",
+  "display_name": "FRIDAY Versicherung",
+  "default_category_template_key": "mobilitaet.kfz_versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "friday versicherung" }
+  ]
+}

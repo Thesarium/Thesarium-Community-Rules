@@ -1,0 +1,9 @@
+{
+  "canonical_name": "eurapon",
+  "display_name": "Eurapon",
+  "default_category_template_key": "gesundheit_wellness.arznei_heilmittel",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "eurapon" }
+  ]
+}

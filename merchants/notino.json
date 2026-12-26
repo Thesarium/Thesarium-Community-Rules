@@ -1,0 +1,9 @@
+{
+  "canonical_name": "notino",
+  "display_name": "Notino",
+  "default_category_template_key": "lebenshaltung.drogerie",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "notino" }
+  ]
+}

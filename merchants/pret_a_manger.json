@@ -1,0 +1,9 @@
+{
+  "canonical_name": "pret_a_manger",
+  "display_name": "Pret A Manger",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "pret a manger" }
+  ]
+}

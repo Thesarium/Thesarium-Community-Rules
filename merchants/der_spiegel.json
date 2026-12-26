@@ -1,0 +1,10 @@
+{
+  "canonical_name": "der_spiegel",
+  "display_name": "DER SPIEGEL",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "der spiegel" },
+    { "type": "name_fuzzy", "value": "spiegel-verlag" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "edgard_cooper",
+  "display_name": "Edgard & Cooper",
+  "default_category_template_key": "lebenshaltung.haustier_bedarf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "edgard & cooper" }
+  ]
+}

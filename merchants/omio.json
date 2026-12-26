@@ -1,0 +1,9 @@
+{
+  "canonical_name": "omio",
+  "display_name": "Omio",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "omio" }
+  ]
+}

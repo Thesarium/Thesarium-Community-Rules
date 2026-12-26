@@ -1,0 +1,9 @@
+{
+  "canonical_name": "wiener_feinbaecker",
+  "display_name": "Wiener Feinbäcker",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "wiener feinbäcker" }
+  ]
+}

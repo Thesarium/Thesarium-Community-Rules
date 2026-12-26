@@ -1,0 +1,10 @@
+{
+  "canonical_name": "holiday_inn",
+  "display_name": "Holiday Inn",
+  "default_category_template_key": "reisen.hotel_unterkunft",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "holiday inn" },
+    { "type": "name_fuzzy", "value": "ihg hotels" }
+  ]
+}

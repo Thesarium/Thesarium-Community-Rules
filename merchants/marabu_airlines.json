@@ -1,0 +1,9 @@
+{
+  "canonical_name": "marabu_airlines",
+  "display_name": "Marabu Airlines",
+  "default_category_template_key": "reisen.transport",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "marabu airlines" }
+  ]
+}

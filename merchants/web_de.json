@@ -1,0 +1,9 @@
+{
+  "canonical_name": "web_de",
+  "display_name": "WEB.DE",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "web.de" }
+  ]
+}

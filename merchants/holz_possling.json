@@ -1,0 +1,9 @@
+{
+  "canonical_name": "holz_possling",
+  "display_name": "Holz Possling",
+  "default_category_template_key": "wohnen.heimwerken_garten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "holz possling" }
+  ]
+}

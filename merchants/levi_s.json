@@ -1,0 +1,11 @@
+{
+  "canonical_name": "levi_s",
+  "display_name": "Levi's",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "levi's" },
+    { "type": "name_fuzzy", "value": "levi strauss" },
+    { "type": "name_fuzzy", "value": "levis" }
+  ]
+}

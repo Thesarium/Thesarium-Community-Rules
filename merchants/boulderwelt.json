@@ -1,0 +1,9 @@
+{
+  "canonical_name": "boulderwelt",
+  "display_name": "Boulderwelt",
+  "default_category_template_key": "freizeit_hobbies_soziales.sport_fitness",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "boulderwelt" }
+  ]
+}

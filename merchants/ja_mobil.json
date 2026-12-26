@@ -1,0 +1,9 @@
+{
+  "canonical_name": "ja_mobil",
+  "display_name": "ja! mobil",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ja! mobil" }
+  ]
+}

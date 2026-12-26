@@ -1,0 +1,9 @@
+{
+  "canonical_name": "q1_tankstelle",
+  "display_name": "Q1 Tankstelle",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "q1 tankstelle" }
+  ]
+}

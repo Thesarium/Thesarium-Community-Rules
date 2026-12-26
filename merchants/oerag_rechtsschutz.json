@@ -1,0 +1,9 @@
+{
+  "canonical_name": "oerag_rechtsschutz",
+  "display_name": "ÖRAG Rechtsschutz",
+  "default_category_template_key": "versicherung.rechtsschutzversicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "örag rechtsschutz" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "vedes",
+  "display_name": "VEDES",
+  "default_category_template_key": "kinder.spielwaren",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "vedes" }
+  ]
+}

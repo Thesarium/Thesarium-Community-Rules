@@ -1,0 +1,10 @@
+{
+  "canonical_name": "s_oliver",
+  "display_name": "s.Oliver",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "s.oliver" },
+    { "type": "name_fuzzy", "value": "s.oliver bernd freier" }
+  ]
+}

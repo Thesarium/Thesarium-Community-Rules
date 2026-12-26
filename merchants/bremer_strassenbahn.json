@@ -1,0 +1,10 @@
+{
+  "canonical_name": "bremer_strassenbahn",
+  "display_name": "Bremer Straßenbahn",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "bremer straßenbahn" },
+    { "type": "name_fuzzy", "value": "bsag" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "call_a_bike",
+  "display_name": "Call a Bike",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "call a bike" }
+  ]
+}

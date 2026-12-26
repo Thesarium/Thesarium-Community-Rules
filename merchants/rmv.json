@@ -1,0 +1,10 @@
+{
+  "canonical_name": "rmv",
+  "display_name": "RMV",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "rmv" },
+    { "type": "name_fuzzy", "value": "rhein-main-verkehrsverbund" }
+  ]
+}

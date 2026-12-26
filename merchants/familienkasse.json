@@ -1,0 +1,9 @@
+{
+  "canonical_name": "familienkasse",
+  "display_name": "Familienkasse",
+  "default_category_template_key": "einnahmen.staatliche_leistung_foerderung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "familienkasse" }
+  ]
+}

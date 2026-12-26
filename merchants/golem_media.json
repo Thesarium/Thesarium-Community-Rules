@@ -1,0 +1,9 @@
+{
+  "canonical_name": "golem_media",
+  "display_name": "Golem Media",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "golem media" }
+  ]
+}

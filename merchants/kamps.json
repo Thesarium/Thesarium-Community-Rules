@@ -1,0 +1,10 @@
+{
+  "canonical_name": "kamps",
+  "display_name": "Kamps",
+  "default_category_template_key": "freizeit_hobbies_soziales.restaurant_cafe_bar",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "kamps" },
+    { "type": "name_fuzzy", "value": "kamps baeckerei" }
+  ]
+}

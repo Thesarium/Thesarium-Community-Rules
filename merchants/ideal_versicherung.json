@@ -1,0 +1,9 @@
+{
+  "canonical_name": "ideal_versicherung",
+  "display_name": "Ideal Versicherung",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "ideal versicherung" }
+  ]
+}

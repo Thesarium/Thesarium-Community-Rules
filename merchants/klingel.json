@@ -1,0 +1,10 @@
+{
+  "canonical_name": "klingel",
+  "display_name": "Klingel",
+  "default_category_template_key": "shopping_unterhaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "klingel" },
+    { "type": "name_fuzzy", "value": "klingel versand" }
+  ]
+}

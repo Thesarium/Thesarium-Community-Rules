@@ -1,0 +1,9 @@
+{
+  "canonical_name": "quick_schuh",
+  "display_name": "Quick Schuh",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "quick schuh" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "canonical_name": "tier",
+  "display_name": "TIER",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "tier" },
+    { "type": "name_fuzzy", "value": "tier mobility" }
+  ]
+}

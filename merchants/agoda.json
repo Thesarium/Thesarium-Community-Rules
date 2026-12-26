@@ -1,0 +1,9 @@
+{
+  "canonical_name": "agoda",
+  "display_name": "Agoda",
+  "default_category_template_key": "reisen.hotel_unterkunft",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "agoda" }
+  ]
+}

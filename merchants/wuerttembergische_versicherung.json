@@ -1,0 +1,9 @@
+{
+  "canonical_name": "wuerttembergische_versicherung",
+  "display_name": "Württembergische Versicherung",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "württembergische versicherung" }
+  ]
+}

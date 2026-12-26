@@ -1,0 +1,9 @@
+{
+  "canonical_name": "pull_bear",
+  "display_name": "Pull & Bear",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "pull & bear" }
+  ]
+}

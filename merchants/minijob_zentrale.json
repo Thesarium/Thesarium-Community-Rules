@@ -1,0 +1,9 @@
+{
+  "canonical_name": "minijob_zentrale",
+  "display_name": "Minijob-Zentrale",
+  "default_category_template_key": "wohnen.haushaltsdienstleistungen",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "minijob-zentrale" }
+  ]
+}

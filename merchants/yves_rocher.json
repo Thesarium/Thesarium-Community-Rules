@@ -1,0 +1,9 @@
+{
+  "canonical_name": "yves_rocher",
+  "display_name": "Yves Rocher",
+  "default_category_template_key": "lebenshaltung.drogerie",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "yves rocher" }
+  ]
+}

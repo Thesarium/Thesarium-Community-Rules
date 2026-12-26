@@ -1,0 +1,9 @@
+{
+  "canonical_name": "willy_tel",
+  "display_name": "willy.tel",
+  "default_category_template_key": "lebenshaltung.festnetz_internet",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "willy.tel" }
+  ]
+}

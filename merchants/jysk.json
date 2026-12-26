@@ -1,0 +1,10 @@
+{
+  "canonical_name": "jysk",
+  "display_name": "JYSK",
+  "default_category_template_key": "wohnen.moebel_haushaltsgeraete",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "jysk" },
+    { "type": "name_fuzzy", "value": "daenisches bettenlager" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "terre_des_hommes",
+  "display_name": "terre des hommes",
+  "default_category_template_key": "freizeit_hobbies_soziales.kirche_spende",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "terre des hommes" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "fonic",
+  "display_name": "FONIC",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "fonic" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "edeka_smart",
+  "display_name": "EDEKA smart",
+  "default_category_template_key": "lebenshaltung.handy",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "edeka smart" }
+  ]
+}

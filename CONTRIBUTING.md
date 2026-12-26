@@ -92,6 +92,18 @@ Worauf achten: Ist es wirklich ein Händler und keine Privatperson? Stimmt die K
 meisten? Ist der Name zu alltäglich für `name_fuzzy`? Bringt die App ihn schon unter einem anderen
 Kurznamen mit?
 
+### Händlerliste der App übernehmen
+
+Ändert sich in der App `src/db/seedMerchants.ts`, gehört der neue Stand auch hierher. Im Ordner der App:
+
+```bash
+node scripts/export-merchants.mjs ../Klarwert-Community-Rules
+```
+
+Das Skript schreibt nur, was sich geändert hat, und merkt sich in `app-list.json` den Stand der Liste.
+Händler und Schreibweisen, die es nur hier gibt, bleiben. Umgekehrt gehört eine Korrektur an Name oder
+Kategorie auch in die Liste der App, sonst überschreibt sie der nächste Lauf.
+
 ### Freigeben
 
 1. Auf GitHub **Actions → Freigeben → Run workflow** (Branch `main`).

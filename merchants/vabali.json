@@ -1,0 +1,9 @@
+{
+  "canonical_name": "vabali",
+  "display_name": "vabali",
+  "default_category_template_key": "gesundheit_wellness.wellness_beauty",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "vabali" }
+  ]
+}

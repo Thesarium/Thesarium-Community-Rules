@@ -1,0 +1,9 @@
+{
+  "canonical_name": "taz_verlag",
+  "display_name": "taz Verlag",
+  "default_category_template_key": "shopping_unterhaltung.buecher_zeitungen_zeitschriften",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "taz verlag" }
+  ]
+}

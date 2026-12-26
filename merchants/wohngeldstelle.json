@@ -1,0 +1,10 @@
+{
+  "canonical_name": "wohngeldstelle",
+  "display_name": "Wohngeldstelle",
+  "default_category_template_key": "einnahmen.staatliche_leistung_foerderung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "wohngeldstelle" },
+    { "type": "name_fuzzy", "value": "wohngeldbehoerde" }
+  ]
+}

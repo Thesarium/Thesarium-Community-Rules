@@ -1,0 +1,10 @@
+{
+  "canonical_name": "prioenergie",
+  "display_name": "PrioEnergie",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "prioenergie" },
+    { "type": "name_fuzzy", "value": "prio energie" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "berge_meer",
+  "display_name": "Berge & Meer",
+  "default_category_template_key": "reisen.pauschalreise",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "berge & meer" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "baldur_garten",
+  "display_name": "Baldur-Garten",
+  "default_category_template_key": "wohnen.heimwerken_garten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "baldur-garten" }
+  ]
+}

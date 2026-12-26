@@ -1,0 +1,9 @@
+{
+  "canonical_name": "arlt_computer",
+  "display_name": "ARLT Computer",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "arlt computer" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "energieversorgung_offenbach",
+  "display_name": "Energieversorgung Offenbach",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "energieversorgung offenbach" }
+  ]
+}

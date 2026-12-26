@@ -1,0 +1,9 @@
+{
+  "canonical_name": "wiener_linien",
+  "display_name": "Wiener Linien",
+  "default_category_template_key": "mobilitaet.taxi_oepnv_sharing",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "wiener linien" }
+  ]
+}

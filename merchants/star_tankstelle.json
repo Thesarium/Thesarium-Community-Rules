@@ -1,0 +1,10 @@
+{
+  "canonical_name": "star_tankstelle",
+  "display_name": "Star Tankstelle",
+  "default_category_template_key": "mobilitaet.tanken",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "star tankstelle" },
+    { "type": "name_fuzzy", "value": "orlen" }
+  ]
+}

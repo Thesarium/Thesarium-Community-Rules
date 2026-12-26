@@ -1,0 +1,9 @@
+{
+  "canonical_name": "haftpflichtkasse",
+  "display_name": "Haftpflichtkasse",
+  "default_category_template_key": "versicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "haftpflichtkasse" }
+  ]
+}

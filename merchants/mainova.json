@@ -1,0 +1,9 @@
+{
+  "canonical_name": "mainova",
+  "display_name": "Mainova",
+  "default_category_template_key": "wohnen.strom",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "mainova" }
+  ]
+}

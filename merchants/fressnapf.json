@@ -1,0 +1,9 @@
+{
+  "canonical_name": "fressnapf",
+  "display_name": "Fressnapf",
+  "default_category_template_key": "lebenshaltung.haustier_bedarf",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "fressnapf" }
+  ]
+}

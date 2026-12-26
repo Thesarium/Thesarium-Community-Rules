@@ -1,0 +1,9 @@
+{
+  "canonical_name": "jobcenter",
+  "display_name": "Jobcenter",
+  "default_category_template_key": "einnahmen.staatliche_leistung_foerderung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "jobcenter" }
+  ]
+}

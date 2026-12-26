@@ -1,0 +1,9 @@
+{
+  "canonical_name": "christ_juweliere",
+  "display_name": "Christ Juweliere",
+  "default_category_template_key": "shopping_unterhaltung.bekleidung_schuhe_accessoires",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "christ juweliere" }
+  ]
+}

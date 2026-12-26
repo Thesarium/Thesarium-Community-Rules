@@ -1,0 +1,9 @@
+{
+  "canonical_name": "jako_o",
+  "display_name": "JAKO-O",
+  "default_category_template_key": "kinder.spielwaren",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "jako-o" }
+  ]
+}

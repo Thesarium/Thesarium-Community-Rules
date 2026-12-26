@@ -1,0 +1,10 @@
+{
+  "canonical_name": "reservix",
+  "display_name": "Reservix",
+  "default_category_template_key": "freizeit_hobbies_soziales.freizeitaktivitaeten",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "reservix" },
+    { "type": "name_fuzzy", "value": "adticket" }
+  ]
+}

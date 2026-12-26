@@ -1,0 +1,10 @@
+{
+  "canonical_name": "siemens_betriebskrankenkasse",
+  "display_name": "Siemens-Betriebskrankenkasse",
+  "default_category_template_key": "versicherung.krankenversicherung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "siemens-betriebskrankenkasse" },
+    { "type": "name_fuzzy", "value": "sbk siemens" }
+  ]
+}

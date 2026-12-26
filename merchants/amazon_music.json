@@ -1,0 +1,11 @@
+{
+  "canonical_name": "amazon_music",
+  "display_name": "Amazon Music",
+  "default_category_template_key": "shopping_unterhaltung.tv_video_musik",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "amazon music" },
+    { "type": "name_fuzzy", "value": "amznmusic" },
+    { "type": "name_fuzzy", "value": "amzn music" }
+  ]
+}

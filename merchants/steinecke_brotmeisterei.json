@@ -1,0 +1,10 @@
+{
+  "canonical_name": "steinecke_brotmeisterei",
+  "display_name": "Steinecke Brotmeisterei",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "steinecke brotmeisterei" },
+    { "type": "name_fuzzy", "value": "steinecke s brot" }
+  ]
+}

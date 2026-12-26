@@ -1,0 +1,13 @@
+{
+  "canonical_name": "galeria",
+  "display_name": "Galeria",
+  "default_category_template_key": "shopping_unterhaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_exact", "value": "galeria" },
+    { "type": "name_fuzzy", "value": "galeria kaufhof" },
+    { "type": "name_fuzzy", "value": "galeria karstadt" },
+    { "type": "name_fuzzy", "value": "karstadt" },
+    { "type": "name_fuzzy", "value": "kaufhof" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "canonical_name": "basic_biomarkt",
+  "display_name": "basic Biomarkt",
+  "default_category_template_key": "lebenshaltung.lebensmittel_getraenke",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "basic biomarkt" }
+  ]
+}

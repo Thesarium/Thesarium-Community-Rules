@@ -1,0 +1,10 @@
+{
+  "canonical_name": "steam",
+  "display_name": "Steam",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "steam" },
+    { "type": "name_fuzzy", "value": "steamgames" }
+  ]
+}

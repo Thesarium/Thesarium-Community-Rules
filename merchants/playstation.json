@@ -1,0 +1,10 @@
+{
+  "canonical_name": "playstation",
+  "display_name": "PlayStation",
+  "default_category_template_key": "shopping_unterhaltung.unterhaltungselektronik_software",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "playstation" },
+    { "type": "name_fuzzy", "value": "sony interactive" }
+  ]
+}

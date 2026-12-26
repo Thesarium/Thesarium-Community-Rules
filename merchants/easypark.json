@@ -1,0 +1,9 @@
+{
+  "canonical_name": "easypark",
+  "display_name": "EasyPark",
+  "default_category_template_key": "mobilitaet.kfz_sonstige",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "easypark" }
+  ]
+}

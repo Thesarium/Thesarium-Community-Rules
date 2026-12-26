@@ -1,0 +1,9 @@
+{
+  "canonical_name": "dpd",
+  "display_name": "DPD",
+  "default_category_template_key": "lebenshaltung",
+  "status": "active",
+  "aliases": [
+    { "type": "name_fuzzy", "value": "dpd" }
+  ]
+}
