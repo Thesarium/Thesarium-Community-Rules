@@ -21,6 +21,8 @@ export function compareReleases(previous, current) {
   const before = entriesOf(previous);
   const after = entriesOf(current);
   const result = { added: [], changed: [], retracted: [], missing: [] };
+  // Auch allein wichtig: Steht hier eine ältere Fassung, benutzt die App bei bekannten Händlern ihre eigene Liste.
+  if (previous.appList !== current.appList) result.changed.push(`Stand der App-Liste: ${previous.appList ?? "keiner"} → ${current.appList ?? "keiner"}`);
   for (const [id, { label, entry }] of after) {
     const old = before.get(id)?.entry;
     if (!old) result.added.push(label);
@@ -35,7 +37,8 @@ export function compareReleases(previous, current) {
 function load(dir) {
   const read = (name) => JSON.parse(readFileSync(path.join(dir, name), "utf8"));
   if (!existsSync(path.join(dir, "haendler.json"))) return { merchants: [], profiles: [] };
-  return { merchants: read("haendler.json").merchants, profiles: read("bankprofile.json").profiles };
+  const { merchants, app_list: appList } = read("haendler.json");
+  return { merchants, appList, profiles: read("bankprofile.json").profiles };
 }
 
 if (isCli(import.meta.url)) {
