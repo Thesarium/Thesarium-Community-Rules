@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/Klarwert/Klarwert-Community-Rules/schema/merchant.schema.json",
-  "title": "Klarwert Händler",
+  "$id": "https://github.com/Thesarium/Thesarium-Community-Rules/schema/merchant.schema.json",
+  "title": "Thesarium Händler",
   "description": "Ein Händler, seine Schreibweisen auf dem Kontoauszug und seine übliche Kategorie. Nie Beträge, Buchungen, IBANs oder Namen von Privatpersonen.",
   "type": "object",
   "additionalProperties": false,

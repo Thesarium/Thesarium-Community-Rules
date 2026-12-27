@@ -23,7 +23,7 @@ const matchesBankProfileSchema = ajv.compile(BANK_PROFILE_SCHEMA);
 
 /**
  * Lässt nur Suchmuster zu, die sicher schnell sind, denn ein langsames würde die App einfrieren.
- * Muss mindestens so streng sein wie `isRegexPatternSafe` in Klarwert/src/db/repositories/merchants.ts:
+ * Muss mindestens so streng sein wie `isRegexPatternSafe` in Thesarium/src/db/repositories/merchants.ts:
  * Lehnt die App ein einziges Muster ab, übernimmt sie die ganze Datei nicht.
  */
 export function checkRegexSafety(pattern) {
@@ -45,7 +45,7 @@ export function checkRegexSafety(pattern) {
 }
 
 const EMAIL = { name: "eine E-Mail-Adresse", test: (s) => /[^\s@]+@[^\s@]+\.[a-z]{2,}/i.test(s) };
-/** Dieselben Muster, vor denen auch die App warnt (Klarwert/src/lib/contribute.ts) */
+/** Dieselben Muster, vor denen auch die App warnt (Thesarium/src/lib/contribute.ts) */
 const PERSONAL = [
   { name: "eine IBAN", test: (s) => /\b[A-Z]{2}\d{2}(?: ?[A-Z0-9]{4}){3,7}(?: ?[A-Z0-9]{1,3})?\b/i.test(s) },
   EMAIL,
@@ -84,7 +84,7 @@ export function validateMerchantFile(data, fileBaseName, filePath) {
   }
   const category = data.default_category_template_key;
   if (category && !CATEGORY_KEYS.has(category)) {
-    errors.push(`${filePath}: "${category}" ist kein gültiger Klarwert-Kategorie-Key. Alle gültigen stehen in schema/category-keys.json.`);
+    errors.push(`${filePath}: "${category}" ist kein gültiger Thesarium-Kategorie-Key. Alle gültigen stehen in schema/category-keys.json.`);
   }
   for (const alias of data.aliases) {
     const check = alias.type === "regex" ? checkRegexSafety(alias.value) : { safe: true };
@@ -138,7 +138,7 @@ export function validateBankProfileFile(data, fileBaseName, filePath) {
   return [...checkTexts(texts, PERSONAL, filePath), ...data.sample_rows.flatMap((row) => checkSampleRow(row, data, filePath))];
 }
 
-/** Dateiname eines Bankformats. Dieselbe Regel steht in Klarwert/src/lib/contribute.ts. */
+/** Dateiname eines Bankformats. Dieselbe Regel steht in Thesarium/src/lib/contribute.ts. */
 export function slugify(name) {
   return name
     .toLowerCase()

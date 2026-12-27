@@ -8,12 +8,12 @@ nicht deine Vermieterin) und keine echte Zeile aus deinem Kontoauszug.
 
 ## 1. In der App (am einfachsten)
 
-**Händler:** Links unten auf **Feedback → Händler vorschlagen**. Klarwert zeigt deine eigenen und
+**Händler:** Links unten auf **Feedback → Händler vorschlagen**. Thesarium zeigt deine eigenen und
 angepassten Händler, du wählst aus und klickst auf „Auf GitHub vorschlagen“. Denselben Dialog findest
 du unter **Kategorien → Händler** im Menü „⋯“ als „Eigene Händler vorschlagen“.
 
 **Bank:** Links unten auf **Feedback → Bankdatei vorschlagen** und eine Datei wählen, die du bei
-deiner Bank heruntergeladen hast. Klarwert liest nur die Namen der Spalten und erfindet die
+deiner Bank heruntergeladen hast. Thesarium liest nur die Namen der Spalten und erfindet die
 Beispielzeile selbst. Deine Buchungen bleiben auf deinem Computer.
 
 In beiden Fällen öffnet sich GitHub mit einem fertigen Text. Du siehst alles noch einmal und schickst
@@ -21,7 +21,7 @@ es selbst ab.
 
 ## 2. Mit einem Formular
 
-[Formular öffnen](https://github.com/Klarwert/Klarwert-Community-Rules/issues/new/choose), „Händler
+[Formular öffnen](https://github.com/Thesarium/Thesarium-Community-Rules/issues/new/choose), „Händler
 vorschlagen“ oder „Bank vorschlagen“ wählen und ausfüllen.
 
 ## 3. Mit einer eigenen Änderung (Pull Request)
@@ -97,7 +97,7 @@ Kurznamen mit?
 Ändert sich in der App `src/db/seedMerchants.ts`, gehört der neue Stand auch hierher. Im Ordner der App:
 
 ```bash
-node scripts/export-merchants.mjs ../Klarwert-Community-Rules
+node scripts/export-merchants.mjs ../Thesarium-Community-Rules
 ```
 
 Das Skript schreibt nur, was sich geändert hat, und merkt sich in `app-list.json` den Stand der Liste.

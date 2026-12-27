@@ -1,5 +1,5 @@
 {
-  "_comment": "Alle Kategorien der App: Schlüssel und Name. Quelle ist TEMPLATE_CATEGORIES in Klarwert/src/db/repositories/categories.ts. Kommt dort eine dazu, hier und in .github/ISSUE_TEMPLATE/merchant_proposal.yml ergänzen. Einen unbekannten Schlüssel ignoriert die App ohne Meldung.",
+  "_comment": "Alle Kategorien der App: Schlüssel und Name. Quelle ist TEMPLATE_CATEGORIES in Thesarium/src/db/repositories/categories.ts. Kommt dort eine dazu, hier und in .github/ISSUE_TEMPLATE/merchant_proposal.yml ergänzen. Einen unbekannten Schlüssel ignoriert die App ohne Meldung.",
   "categories": {
     "wohnen": "Wohnen",
     "wohnen.wohnnebenkosten": "Wohnen: Wohnnebenkosten",

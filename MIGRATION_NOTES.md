@@ -15,7 +15,7 @@ Festnetz und Internet.
 
 ## August 2026: Kategorien aus der alten Vorlage
 
-Die ersten Händler kamen aus `Klarwert/community-repo-template`. Keiner der Kategorie-Schlüssel dort
+Die ersten Händler kamen aus `Thesarium/community-repo-template`. Keiner der Kategorie-Schlüssel dort
 (z. B. `freizeit.shopping`) passte zur App, sie hätte die Händler ohne Kategorie angelegt, ohne etwas
 zu melden. Seitdem prüft `npm run validate` jeden Schlüssel gegen
 [`schema/category-keys.json`](schema/category-keys.json).

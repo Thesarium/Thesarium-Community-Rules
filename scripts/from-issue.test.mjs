@@ -30,13 +30,13 @@ const form = (name, category, spellings) => `### ${FORM.name}\n\n${name}\n\n### 
 
 describe("Beiträge aus der App", () => {
   it("liest Händler aus dem Text, den „Auf GitHub vorschlagen“ erzeugt", () => {
-    const text = `- **Testladen** → Drogerie (Schreibweisen: testladen)\n\nZum Übernehmen:\n\n${block(JSON.stringify([merchant()]))}\n\nErstellt mit Klarwert.`;
+    const text = `- **Testladen** → Drogerie (Schreibweisen: testladen)\n\nZum Übernehmen:\n\n${block(JSON.stringify([merchant()]))}\n\nErstellt mit Thesarium.`;
     const [entry] = readContribution(text.replace(/\n/g, "\r\n"));
     expect(checkEntry(entry)).toMatchObject({ file: "merchants/testladen.json", errors: [], notes: [] });
   });
 
   it("liest ein Bankformat und bildet den Dateinamen wie die App", () => {
-    const [entry] = readContribution(`Aufbau der Datei von **Testbank Süd**.\n\n${block(JSON.stringify(bank, null, 2))}\n\nErstellt mit Klarwert.`);
+    const [entry] = readContribution(`Aufbau der Datei von **Testbank Süd**.\n\n${block(JSON.stringify(bank, null, 2))}\n\nErstellt mit Thesarium.`);
     expect(checkEntry(entry)).toMatchObject({ file: "bank-profiles/testbank-sud.json", errors: [] });
   });
 

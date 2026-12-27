@@ -1,9 +1,9 @@
 {
-  "name": "klarwert-community-rules",
+  "name": "thesarium-community-rules",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "description": "Gemeinsam gepflegte Händler und Bankformate für Klarwert (https://github.com/Klarwert/Klarwert).",
+  "description": "Gemeinsam gepflegte Händler und Bankformate für Thesarium (https://github.com/Thesarium/Thesarium).",
   "license": "CC0-1.0",
   "engines": {
     "node": ">=20"

@@ -1,12 +1,12 @@
 name: Bank vorschlagen
-description: Klarwert erkennt den Kontoauszug deiner Bank noch nicht.
+description: Thesarium erkennt den Kontoauszug deiner Bank noch nicht.
 title: "Bank-Profil: "
 labels: ["bank-profile-proposal"]
 body:
   - type: markdown
     attributes:
       value: |
-        **Am einfachsten geht es in der App:** Feedback → Bankdatei vorschlagen. Klarwert liest dort nur den Aufbau deiner Datei und erfindet die Beispielzeile selbst.
+        **Am einfachsten geht es in der App:** Feedback → Bankdatei vorschlagen. Thesarium liest dort nur den Aufbau deiner Datei und erfindet die Beispielzeile selbst.
 
         Dein Beitrag ist öffentlich. **Bitte keine echte Zeile aus deinem Kontoauszug einfügen.**
   - type: input

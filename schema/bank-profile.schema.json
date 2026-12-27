@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/Klarwert/Klarwert-Community-Rules/schema/bank-profile.schema.json",
-  "title": "Klarwert Bankformat",
+  "$id": "https://github.com/Thesarium/Thesarium-Community-Rules/schema/bank-profile.schema.json",
+  "title": "Thesarium Bankformat",
   "description": "Aufbau einer Kontoauszug-Datei: Spalten, Trennzeichen, Schreibweise von Datum und Betrag. Beispielzeilen sind immer erfunden.",
   "type": "object",
   "additionalProperties": false,
@@ -35,7 +35,7 @@
     },
     "column_map": {
       "type": "object",
-      "description": "Bedeutung → Spaltenname. Die Bedeutungen entsprechen ColumnRole in Klarwert/src/lib/import/bankProfiles.ts.",
+      "description": "Bedeutung → Spaltenname. Die Bedeutungen entsprechen ColumnRole in Thesarium/src/lib/import/bankProfiles.ts.",
       "additionalProperties": false,
       "required": ["date", "amount"],
       "properties": {

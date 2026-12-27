@@ -80,7 +80,7 @@ describe("validateMerchantFile", () => {
       "testmerchant",
       "merchants/testmerchant.json",
     );
-    expect(errors.some((e) => e.includes("kein gültiger Klarwert-Kategorie-Key"))).toBe(true);
+    expect(errors.some((e) => e.includes("kein gültiger Thesarium-Kategorie-Key"))).toBe(true);
   });
 
   it("erlaubt default_category_template_key: null (z. B. Zahlungsdienstleister)", () => {

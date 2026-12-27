@@ -2,8 +2,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Fehler oder Wunsch zur App
-    url: https://github.com/Klarwert/Klarwert/issues/new/choose
+    url: https://github.com/Thesarium/Thesarium/issues/new/choose
     about: Hier geht es nur um Händler und Bankformate.
   - name: Sicherheitslücke melden
-    url: https://github.com/Klarwert/Klarwert-Community-Rules/security/policy
+    url: https://github.com/Thesarium/Thesarium-Community-Rules/security/policy
     about: Bitte nicht öffentlich. Hier steht, wie es vertraulich geht.

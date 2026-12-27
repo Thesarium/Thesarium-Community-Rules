@@ -8,7 +8,7 @@ import { ROOT } from "./validate.mjs";
 const folders = [];
 /** Baut in einen eigenen Ordner, damit ein Testlauf dist/ nicht verändert. */
 function build() {
-  const folder = mkdtempSync(path.join(tmpdir(), "klarwert-regeln-"));
+  const folder = mkdtempSync(path.join(tmpdir(), "thesarium-regeln-"));
   folders.push(folder);
   execFileSync(process.execPath, [path.join(ROOT, "scripts/build.mjs"), folder]);
   return ["haendler.json", "bankprofile.json"].map((name) => readFileSync(path.join(folder, name), "utf8"));

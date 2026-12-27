@@ -2,7 +2,7 @@
 // Macht aus einem Beitrag geprüfte Dateien in merchants/ und bank-profiles/. Für Betreuende:
 //
 //   gh issue view 12 --json body --jq .body | node scripts/from-issue.mjs
-//   node scripts/from-issue.mjs klarwert-haendler-vorschlaege.json
+//   node scripts/from-issue.mjs thesarium-haendler-vorschlaege.json
 //
 // Liest den JSON-Block, den die App einträgt, eine angehängte Datei oder das ausgefüllte
 // Händler-Formular. Der Text kommt von Fremden: Er wird nur gelesen, nie ausgeführt. Geschrieben wird
